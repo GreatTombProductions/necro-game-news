@@ -1,23 +1,23 @@
 {
-  "total_games": 65,
-  "total_updates": 2488,
-  "recent_updates_30d": 104,
+  "total_games": 67,
+  "total_updates": 2543,
+  "recent_updates_30d": 105,
   "vampirism": {
     "absent": 15,
     "channeled": 5,
     "implied": 3,
-    "outright": 42
+    "outright": 44
   },
   "hemomancy": {
     "a": 14,
-    "absent": 24,
+    "absent": 26,
     "b": 13,
     "c": 9,
     "d": 5
   },
   "pov": {
-    "character": 55,
+    "character": 57,
     "unit": 10
   },
-  "last_updated": "2026-12-01T20:37:03.087248"
+  "last_updated": "2026-12-02T01:17:40.249428"
 }

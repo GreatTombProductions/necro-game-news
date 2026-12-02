@@ -10,6 +10,18 @@ games:
     long-lost blood magic.
   priority: low
   date_updated: '2026-11-27'
+- name: Blood Bar Tycoon
+  steam_id: 2776780
+  classification:
+    vampirism: outright
+    hemomancy: absent
+    pov: character
+    availability: instant
+  priority: medium
+  date_updated: '2026-12-02'
+  vampirism_notes: 'Run a vampire bar as its vampire manager: lure mortals into the
+    blood factory, hire vampire minions, and keep the hunters from burning it all
+    down.'
 - name: Blood Bounty
   steam_id: 4362610
   classification:
@@ -101,6 +113,18 @@ games:
   priority: medium
   date_updated: '2026-11-20'
   vampirism_notes: One of the controllable characters is a vampire.
+- name: 'Grim Pulse: The First Blood'
+  steam_id: 4481130
+  classification:
+    vampirism: outright
+    hemomancy: absent
+    pov: character
+    availability: instant
+  priority: medium
+  date_updated: '2026-12-02'
+  vampirism_notes: 'Play Aelthar, the First Vampire waking into a modern city ruled
+    by three covens: transform mid-combat, eavesdrop your way through the streets,
+    and climb the towers that hold the truth.'
 - name: Incremental Vampire
   steam_id: 4910220
   classification:
