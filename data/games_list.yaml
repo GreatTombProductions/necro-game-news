@@ -36,6 +36,17 @@ games:
   dimension_1_notes: You dig up bones and hire skeletons into a workforce that keeps
     the graveyards running, including when a guardian turns the island into a fight
     your army charges. Hiring the dead is the loop.
+- name: Bone-Bound
+  steam_id: 3856590
+  classification:
+    dimension_1: b
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: A turn-based lane deckbuilder where you summon and evolve skeletal
+    forces and allied creatures to conquer enemy castles.
 - name: Cozy Necromancy
   steam_id: 5349910
   classification:
@@ -152,6 +163,17 @@ games:
   dimension_1_notes: Raise a skeleton army that fights for you — you cannot attack
     directly — and grow it from hollow shells into a veteran force across settlements
     and autonomous raids.
+- name: Graveyard Keeper 2
+  steam_id: 4358690
+  classification:
+    dimension_1: b
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: gated
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: Manage a medieval graveyard and lead your own zombie army into
+    battle as the Grand Inquisitor, unlocking undead labor as you rebuild the town.
 - name: Greenhearth Necromancer
   steam_id: 2127570
   classification:
@@ -206,6 +228,39 @@ games:
   priority: medium
   date_updated: '2026-07-27'
   dimension_1_notes: Steam page shows spectral and undead looking minions.
+- name: Hell Worlds Reinvigorated
+  steam_id: 3511850
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: Play Cyris, a necromancer crossing twenty demon realms on a quest
+    to end the invasion of the earth realm.
+- name: Idle Necronomics
+  steam_id: 5085820
+  classification:
+    dimension_1: b
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: An idle clicker where you reap souls as the Necromancer and invest
+    them into an undead operation, including a portfolio of undead companions.
+- name: Infinite Night 2
+  steam_id: 5389000
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: gated
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: A horde-survival action RPG; the Necromancer Morven is a playable
+    character in the paid Necromancer DLC, fighting alongside his summons.
 - name: Les Bones
   steam_id: 5011110
   classification:
@@ -355,6 +410,17 @@ games:
   date_updated: '2026-11-01'
   dimension_1_notes: 'You play the necromancer. One of the three skill trees is summons:
     the pitch says to raise the dead and that they await your command.'
+- name: 'Necromancer: Revival of the Dead'
+  steam_id: 5489800
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-11'
+  dimension_1_notes: Every enemy you fell rises to fight for you, and defeated kings
+    join as elite summons; the longer you fight, the larger your legion grows.
 - name: Necromancers' Arena
   steam_id: 2401100
   classification:

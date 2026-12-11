@@ -91,6 +91,17 @@ games:
     unlock devastating powers.
   priority: medium
   date_updated: '2026-11-27'
+- name: 'Drako: Blood Heist'
+  steam_id: 4104790
+  classification:
+    vampirism: outright
+    hemomancy: absent
+    pov: character
+    availability: instant
+  priority: medium
+  date_updated: '2026-12-11'
+  vampirism_notes: Play Drako, a vampire cat heisting the city's blood banks in a
+    roguelite action game.
 - name: 'Embersong: History Is Yours'
   steam_id: 5208510
   classification:
