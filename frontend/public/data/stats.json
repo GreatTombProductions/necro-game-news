@@ -1,7 +1,7 @@
 {
   "total_games": 244,
-  "total_updates": 8793,
-  "recent_updates_30d": 222,
+  "total_updates": 8807,
+  "recent_updates_30d": 231,
   "dimension_1": {
     "a": 129,
     "b": 51,
@@ -16,5 +16,5 @@
     "explicit": 160,
     "implied": 84
   },
-  "last_updated": "2026-12-18T14:33:41.646017"
+  "last_updated": "2026-12-18T20:37:21.100091"
 }
