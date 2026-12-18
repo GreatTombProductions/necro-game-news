@@ -47,6 +47,17 @@ games:
   date_updated: '2026-12-11'
   dimension_1_notes: A turn-based lane deckbuilder where you summon and evolve skeletal
     forces and allied creatures to conquer enemy castles.
+- name: 'BOO & BONES: Bring the Village Back to Life'
+  steam_id: 5418630
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-18'
+  dimension_1_notes: Rebuild each villager's scattered skeleton piece by piece, then
+    a ritual wakes them as a ghost to bring the village back to life.
 - name: Cozy Necromancy
   steam_id: 5349910
   classification:
