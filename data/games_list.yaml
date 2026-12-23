@@ -58,6 +58,17 @@ games:
   date_updated: '2026-12-18'
   dimension_1_notes: Rebuild each villager's scattered skeleton piece by piece, then
     a ritual wakes them as a ghost to bring the village back to life.
+- name: CODEX MORTIS
+  steam_id: 4084120
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: Play a necromancer in a horde-survivor deckbuilder, where a summoning
+    deck crowds the field with skeletons.
 - name: Cozy Necromancy
   steam_id: 5349910
   classification:
@@ -107,6 +118,17 @@ games:
   dimension_1_notes: Summon a skeleton army and position it to break enemy defenses
     and capture towers; your necromancer skills are the progression path across every
     level.
+- name: Deathward
+  steam_id: 3968360
+  classification:
+    dimension_1: b
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: 'A dungeon crawler built on necromancy: summon undead minions,
+    wield a skeletal hand, and shape spirit magic.'
 - name: Decromancy
   steam_id: 4137380
   classification:
@@ -140,6 +162,17 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: 'Idle empire-builder: raise corpses into an undead army, build
     the necropolis, and conquer the living.'
+- name: Flesh (Classic)
+  steam_id: 3078230
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: A mage learns necromancy and raises monster remains as undead
+    that fight for you in turn-based battles.
 - name: Forsaken Lands
   steam_id: 2464640
   classification:
@@ -443,6 +476,18 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: Twin-stick arena game; raise the dead to fight alongside you
     amid ten elemental spell kits.
+- name: Necromancer’s Domain
+  steam_id: 4304280
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: 'Become a necromancer and raise the fallen into an undead army
+    and workforce: build the dungeon, work the dead, and spread terror across the
+    world.'
 - name: Neighbourhood Necromancer
   steam_id: 633580
   classification:
@@ -454,6 +499,28 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: 'Interactive fiction: command the undead to take revenge on the
     suburbs, starting with local infrastructure.'
+- name: Papermancer
+  steam_id: 4146970
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: Command summoned units against rival necromancers in a tactics
+    game where death is not necessarily the end.
+- name: Phantom Necro
+  steam_id: 3718410
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: 'Lead a necromancer army: gather souls, summon phantoms, and
+    build squads to claim the throne.'
 - name: Praise Dead
   steam_id: 2459180
   classification:
@@ -816,6 +883,17 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: Zone-control PvE matches; play the Necromancer commanding undead
     forces against the Alliance.
+- name: Underground Prisoner
+  steam_id: 2943380
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: A necromancer's platforming quest for the soul herb that can
+    summon and control the souls of the dead.
 - name: Unferat
   steam_id: 1271750
   classification:
@@ -1418,6 +1496,17 @@ games:
     is the entire game.
   dimension_2_notes: The overhead view is the mastermind's own — you are the brains
     behind the outbreak, not an observer directing someone else's necromancer.
+- name: 'Zombie Tycoon 2: Brainhov''s Revenge'
+  steam_id: 252270
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-23'
+  dimension_1_notes: Command six zombie squad types as a mad-scientist mastermind
+    and unleash a horde on your rival.
 - name: Zorbus
   steam_id: 2125420
   classification:

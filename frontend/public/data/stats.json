@@ -1,20 +1,20 @@
 {
-  "total_games": 244,
-  "total_updates": 8828,
-  "recent_updates_30d": 235,
+  "total_games": 252,
+  "total_updates": 8896,
+  "recent_updates_30d": 243,
   "dimension_1": {
-    "a": 129,
-    "b": 51,
+    "a": 135,
+    "b": 52,
     "c": 36,
-    "d": 28
+    "d": 29
   },
   "dimension_2": {
-    "character": 212,
+    "character": 220,
     "unit": 32
   },
   "dimension_3": {
-    "explicit": 160,
-    "implied": 84
+    "explicit": 167,
+    "implied": 85
   },
-  "last_updated": "2026-12-22T20:37:26.844852"
+  "last_updated": "2026-12-23T18:04:03.367722"
 }

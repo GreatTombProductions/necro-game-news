@@ -66,6 +66,18 @@ games:
   date_updated: '2026-11-27'
   vampirism_notes: 'Rule the night as a vampire sovereign: stalk a living village,
     kill or turn each victim, and manage your castle bloodline against hunter waves.'
+- name: Chaos Chess Definitive Edition
+  steam_id: 5352000
+  classification:
+    vampirism: outright
+    hemomancy: absent
+    pov: unit
+    availability: gated
+  priority: medium
+  date_updated: '2026-12-23'
+  vampirism_notes: 'Take the vampire side in Court of Blood scenarios: command the
+    Vampire Bride and Blood Knight, and raise captured enemies as thralls.'
+  price_notes: Requires Court of Blood DLC
 - name: Crowns & Colossi
   steam_id: 5451060
   classification:
