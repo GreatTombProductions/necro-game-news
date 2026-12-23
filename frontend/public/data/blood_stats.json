@@ -1,7 +1,7 @@
 {
   "total_games": 69,
-  "total_updates": 2629,
-  "recent_updates_30d": 108,
+  "total_updates": 2630,
+  "recent_updates_30d": 101,
   "vampirism": {
     "absent": 15,
     "channeled": 5,
@@ -19,5 +19,5 @@
     "character": 58,
     "unit": 11
   },
-  "last_updated": "2026-12-23T18:04:03.376703"
+  "last_updated": "2026-12-23T20:39:23.487081"
 }
