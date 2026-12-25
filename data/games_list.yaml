@@ -47,6 +47,17 @@ games:
   date_updated: '2026-12-11'
   dimension_1_notes: A turn-based lane deckbuilder where you summon and evolve skeletal
     forces and allied creatures to conquer enemy castles.
+- name: BoneForged:Legion
+  steam_id: 4152680
+  classification:
+    dimension_1: a
+    dimension_2: unit
+    dimension_3: explicit
+    dimension_4: instant
+  priority: high
+  date_updated: '2026-12-25'
+  dimension_1_notes: Undead auto-battler where you raise, merge, and command an army
+    of skeletal fighters, death knights, and necromancers through a dark-fantasy campaign.
 - name: 'BOO & BONES: Bring the Village Back to Life'
   steam_id: 5418630
   classification:
@@ -218,6 +229,18 @@ games:
   date_updated: '2026-12-11'
   dimension_1_notes: Manage a medieval graveyard and lead your own zombie army into
     battle as the Grand Inquisitor, unlocking undead labor as you rebuild the town.
+- name: 'Graveyard Shift: A Sage''s Last Stand'
+  steam_id: 4951060
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-25'
+  dimension_1_notes: Roguelike deckbuilder where you play a mortician turning corpses
+    on your table into cards through embalming, dissection, and soul-severing rituals,
+    with bound souls fighting beside you.
 - name: Greenhearth Necromancer
   steam_id: 2127570
   classification:
@@ -305,6 +328,18 @@ games:
   date_updated: '2026-12-11'
   dimension_1_notes: A horde-survival action RPG; the Necromancer Morven is a playable
     character in the paid Necromancer DLC, fighting alongside his summons.
+- name: Interweaver
+  steam_id: 2916270
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: low
+  date_updated: '2026-12-25'
+  dimension_1_notes: Puzzle platformer where you play a necromancy student rescuing
+    familiars from Sepultus Academia, with necromancy as setting and character background
+    rather than a corpse-raising mechanic.
 - name: Les Bones
   steam_id: 5011110
   classification:
@@ -340,6 +375,17 @@ games:
   dimension_1_notes: You wake already a lich, and the work of the game is raising
     undead armies and assigning those minions across your domains. Spell research
     sits on that same loop rather than beside it.
+- name: Life Eternal
+  steam_id: 2703910
+  classification:
+    dimension_1: d
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: low
+  date_updated: '2026-12-25'
+  dimension_1_notes: Story-driven exploration adventure with no combat where you play
+    a necromancer gathering the spell and tools to revive his dead lord.
 - name: Lord of Undead
   steam_id: 4018330
   classification:
@@ -499,6 +545,18 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: 'Interactive fiction: command the undead to take revenge on the
     suburbs, starting with local infrastructure.'
+- name: ORB27
+  steam_id: 5037050
+  classification:
+    dimension_1: a
+    dimension_2: unit
+    dimension_3: explicit
+    dimension_4: instant
+  priority: high
+  date_updated: '2026-12-25'
+  dimension_1_notes: Turn-based tactical board game pitting two Hosts of the Dead
+    against each other, with a Necromancer piece that raises fresh skeletons as your
+    ranks fall.
 - name: Papermancer
   steam_id: 4146970
   classification:
@@ -625,6 +683,17 @@ games:
   dimension_1_notes: Obedient Zombie weapon card summons friendly zombie minions that
     fight for you, one of several undead-summoning skills — isolated features in a
     large absurdist weapon roster with no necromancy specialization.
+- name: SnekromancY
+  steam_id: 4314770
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: high
+  date_updated: '2026-12-25'
+  dimension_1_notes: Snake-meets-roguelite where you devour foes and raise an army
+    of zombies, skeletons, and ghosts that trail behind you and fight.
 - name: 'Sword of the Necromancer: Resurrection'
   steam_id: 2782880
   classification:
@@ -1481,6 +1550,18 @@ games:
   priority: medium
   date_updated: '2025-12-09'
   dimension_1_notes: Undead Hordes race (includes necromancer)
+- name: Zombie God
+  steam_id: 3035320
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: high
+  date_updated: '2026-12-25'
+  dimension_1_notes: Roguelite strategy game where you play as a zombie mastermind
+    commanding hordes, mutating the undead, and harvesting fallen human corpses to
+    expand your army.
 - name: Zombie Night Terror
   steam_id: 416680
   classification:
@@ -1496,6 +1577,18 @@ games:
     is the entire game.
   dimension_2_notes: The overhead view is the mastermind's own — you are the brains
     behind the outbreak, not an observer directing someone else's necromancer.
+- name: Zombie Self-Cultivation
+  steam_id: 4187670
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2026-12-25'
+  dimension_1_notes: Post-apocalyptic action RPG where you play a girl whose core
+    ability is capturing, equipping, commanding, and summoning zombies to fight and
+    solve levels.
 - name: 'Zombie Tycoon 2: Brainhov''s Revenge'
   steam_id: 252270
   classification:

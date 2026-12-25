@@ -66,6 +66,17 @@ games:
   date_updated: '2026-11-27'
   vampirism_notes: 'Rule the night as a vampire sovereign: stalk a living village,
     kill or turn each victim, and manage your castle bloodline against hunter waves.'
+- name: 'Breath of Death VII: The Beginning: Reanimated'
+  steam_id: 3184210
+  classification:
+    vampirism: outright
+    hemomancy: absent
+    pov: unit
+    availability: unknown
+  priority: medium
+  date_updated: '2026-12-25'
+  vampirism_notes: Lita, a vampire techie, is one of the four playable party members
+    in this turn-based retro parody RPG.
 - name: Chaos Chess Definitive Edition
   steam_id: 5352000
   classification:
