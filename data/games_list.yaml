@@ -12,6 +12,17 @@ games:
     as Imps; with Demon's Altar, Sacrifice tome, and Carnage it forms a coherent death/sacrifice
     specialization — but no undead units or necromancy terminology exist elsewhere
     in the game. King of Blood unlocks after killing 9,999 enemy units.
+- name: Balls vs. Tombs
+  steam_id: 4373120
+  classification:
+    dimension_1: c
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: unknown
+  priority: low
+  date_updated: '2027-01-01'
+  dimension_1_notes: Recover stolen souls from enemies and return them to their graves
+    to rebuild the cemetery and open new areas.
 - name: 'Black Heaven: A Necromantic Dating Sim'
   steam_id: 2584680
   classification:
@@ -36,6 +47,17 @@ games:
   dimension_1_notes: You dig up bones and hire skeletons into a workforce that keeps
     the graveyards running, including when a guardian turns the island into a fight
     your army charges. Hiring the dead is the loop.
+- name: Bone To Gather
+  steam_id: 3349800
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: high
+  date_updated: '2027-01-01'
+  dimension_1_notes: Build a team of skeletons that shatter in a single hit. Scoop
+    up their scattered bones to bring them back before the whole team falls apart.
 - name: Bone-Bound
   steam_id: 3856590
   classification:
@@ -80,6 +102,17 @@ games:
   date_updated: '2026-12-23'
   dimension_1_notes: Play a necromancer in a horde-survivor deckbuilder, where a summoning
     deck crowds the field with skeletons.
+- name: 'Commander: Zombie Wars'
+  steam_id: 2510510
+  classification:
+    dimension_1: a
+    dimension_2: unit
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: Choose the zombie side of this turn-based war to infect cities
+    and recruit different breeds of undead.
 - name: Cozy Necromancy
   steam_id: 5349910
   classification:
@@ -151,6 +184,17 @@ games:
   date_updated: '2026-11-27'
   dimension_1_notes: Fight through encounters with a deck of zombeast cards holding
     the essences of previously living creatures.
+- name: Defiance Survivors
+  steam_id: 3122720
+  classification:
+    dimension_1: c
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: unknown
+  priority: low
+  date_updated: '2027-01-01'
+  dimension_1_notes: In Resistance Mode you play the summoner. A sword-and-shield
+    skeleton is one of the monsters you can pick for your six slots.
 - name: Dungeon Dash - Tales of the Necromancer
   steam_id: 2300330
   classification:
@@ -195,6 +239,28 @@ games:
   date_updated: '2026-11-20'
   dimension_1_notes: Viola, a Disciple of Death, fights with scythe, bone and ghost
     cards in your three-hero squad.
+- name: Frankenmine
+  steam_id: 4481330
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: unknown
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: Dig up graves for bones and flesh, piece together your own creature
+    and bring it to life.
+- name: Funny Bones
+  steam_id: 3896780
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: Spell out body parts to summon the missing pieces of each skeleton
+    before it fades. Story mode takes you inside a necromancer’s school.
 - name: 'GONE: Game of Necromancy Education'
   steam_id: 2855190
   classification:
@@ -433,6 +499,17 @@ games:
   date_updated: '2026-10-16'
   dimension_1_notes: You learn necromancy from a bound lich as the way through the
     story, and interrogating the graveyard's ghosts is part of that work.
+- name: Necromancer
+  steam_id: 3871030
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: explicit
+    dimension_4: instant
+  priority: high
+  date_updated: '2027-01-01'
+  dimension_1_notes: Harvest souls and bodies from fallen enemies, then summon the
+    undead to swell your army.
 - name: 'Necromancer : Winter'
   steam_id: 1560860
   classification:
@@ -602,6 +679,17 @@ games:
   dimension_1_notes: Enchantée's Fabled Power returns a killed enemy to life as a
     Charmed Ally — a single functional death-raising power in a 138-power pool; other
     lich-themed powers are generic ally revives.
+- name: Skeletal Skism 2
+  steam_id: 2915050
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: Lead a skeleton army as its king in real-time duels. Gear up
+    mid-battle to break through to the rival throne.
 - name: 'Skul: The Hero Slayer'
   steam_id: 1147560
   aliases:
@@ -705,6 +793,28 @@ games:
   date_updated: '2026-10-09'
   dimension_1_notes: 3D remake of the original adventure; the tactical summoning system
     lets you turn defeated foes into allies.
+- name: Tango Mortal
+  steam_id: 5105570
+  classification:
+    dimension_1: b
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: gated
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: La Comparsa Podrida lets you recruit some of the infected you
+    defeat. Build their loyalty and train them to fight alongside you.
+- name: THE FIRST ZOMBIE
+  steam_id: 5099420
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: high
+  date_updated: '2027-01-01'
+  dimension_1_notes: Charge into passersby in Tokyo and turn them into allies. Your
+    horde can grow to a hundred zombies in a single stage.
 - name: The Nascent Necromancer
   steam_id: 2570410
   classification:
@@ -1550,6 +1660,17 @@ games:
   priority: medium
   date_updated: '2025-12-09'
   dimension_1_notes: Undead Hordes race (includes necromancer)
+- name: Zombie Cropse
+  steam_id: 5032330
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: high
+  date_updated: '2027-01-01'
+  dimension_1_notes: Plant zombie seeds in your graveyard. Sell the harvest or send
+    it raiding across five territories.
 - name: Zombie God
   steam_id: 3035320
   classification:
@@ -1562,6 +1683,17 @@ games:
   dimension_1_notes: Roguelite strategy game where you play as a zombie mastermind
     commanding hordes, mutating the undead, and harvesting fallen human corpses to
     expand your army.
+- name: Zombie Junction
+  steam_id: 5279370
+  classification:
+    dimension_1: a
+    dimension_2: character
+    dimension_3: implied
+    dimension_4: instant
+  priority: medium
+  date_updated: '2027-01-01'
+  dimension_1_notes: Slide zombies into open lanes to decide who reaches the fight
+    first. Your crew battles automatically once it hits the road.
 - name: Zombie Night Terror
   steam_id: 416680
   classification:
