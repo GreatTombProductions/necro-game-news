@@ -46,6 +46,26 @@ class EvidenceTests(unittest.TestCase):
             self.assertIsNone(result["coming_soon"])
 
 
+class SweepTests(unittest.TestCase):
+    def test_partial_sweep_keeps_results_and_names_only_unrecovered_pages(self):
+        import tempfile
+        from pathlib import Path
+        from urllib.error import HTTPError
+
+        rate_limit = HTTPError('https://example.org', 429, 'slow down', {}, None)
+        hit = {'appid': 42, 'name': 'Necromancer', 'released': '2027'}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'result.json'
+            with patch('sys.argv', ['recon', '--terms', 'lich', '--json', str(path)]), \
+                    patch.object(recon, 'load_tracked', return_value=(set(), set())), \
+                    patch.object(recon, 'fetch_search', side_effect=[rate_limit, [hit], rate_limit, rate_limit]), \
+                    patch.object(recon.time, 'sleep'):
+                self.assertNotEqual(recon.main(), 0)
+            result = json.loads(path.read_text())
+            self.assertEqual(result['failed_pages'], [{'term': 'lich', 'page': 1}])
+            self.assertEqual(result['strong'][0]['appid'], 42)
+
+
 class BloodTermsTests(unittest.TestCase):
     # S65: --blood sweeps the sanguine registry with its own term set. The
     # necro default must not change shape when the blood set is added.
@@ -81,6 +101,15 @@ class PublishTests(unittest.TestCase):
         self.assertIn("./frontend/public/data/blood_stats.json", commit)
         self.assertEqual(commands[2], ["git", "push", "origin", "main"])
         self.assertTrue(run.call_args_list[1].kwargs["check"])
+
+    def test_cli_propagates_failed_deploy_after_sync(self):
+        argv = ['add_game_to_yaml.py', '--steam-id', '42', '--name', 'Fixture',
+                '--dim1', 'a', '--dim2', 'character', '--dim3', 'explicit', '--deploy']
+        with patch('sys.argv', argv), patch.object(add, 'load_yaml', return_value={'games': []}), \
+                patch.object(add, 'save_yaml'), patch.object(add, 'sync_to_database', return_value=True), \
+                patch.object(add, 'deploy', return_value=False) as deploy:
+            self.assertNotEqual(add.main(), 0)
+            deploy.assert_called_once()
 
     def test_failed_commit_stops_before_push(self):
         with patch.object(subprocess, "run", side_effect=[

@@ -89,26 +89,23 @@ def fetch_search(term: str, start: int, mode: str) -> list:
     return rows
 
 
-def sweep(terms: list, pages: int, mode: str, delay: float) -> dict:
-    found = {}
+def sweep(terms: list, pages: int, mode: str, delay: float) -> tuple[dict, list]:
+    found, failed_pages = {}, []
     for term in terms:
         for pg in range(pages):
             try:
-                rows = fetch_search(term, pg * 100, mode)
-            except urllib.error.HTTPError as exc:
-                if exc.code != 429:
-                    print(f"  ! {term} p{pg}: {exc}", file=sys.stderr)
-                    continue
-                wait = max(delay * 5, 12)
-                print(f"  ! {term} p{pg}: 429, retrying in {wait:.0f}s", file=sys.stderr)
-                time.sleep(wait)
                 try:
                     rows = fetch_search(term, pg * 100, mode)
-                except Exception as exc2:  # noqa: BLE001 - recon should be resilient
-                    print(f"  ! {term} p{pg}: {exc2}", file=sys.stderr)
-                    continue
-            except Exception as exc:  # noqa: BLE001 - recon should be resilient
+                except urllib.error.HTTPError as exc:
+                    if exc.code != 429:
+                        raise
+                    wait = max(delay * 5, 12)
+                    print(f"  ! {term} p{pg}: 429, retrying in {wait:.0f}s", file=sys.stderr)
+                    time.sleep(wait)
+                    rows = fetch_search(term, pg * 100, mode)
+            except Exception as exc:  # noqa: BLE001 - keep partial evidence for targeted retries
                 print(f"  ! {term} p{pg}: {exc}", file=sys.stderr)
+                failed_pages.append({"term": term, "page": pg})
                 continue
             for row in rows:
                 a = row["appid"]
@@ -118,7 +115,7 @@ def sweep(terms: list, pages: int, mode: str, delay: float) -> dict:
                     row["terms"] = {term}
                     found[a] = row
             time.sleep(delay)
-    return found
+    return found, failed_pages
 
 
 def load_tracked() -> tuple:
@@ -261,7 +258,7 @@ def main() -> int:
     terms = args.terms.split(",") if args.terms else default_terms
     print(f"== recon sweep | registry={registry} | mode={args.mode} | terms={len(terms)} | pages={args.pages} ==")
 
-    found = sweep(terms, args.pages, args.mode, args.delay)
+    found, failed_pages = sweep(terms, args.pages, args.mode, args.delay)
     reg_ids, cand_ids = load_tracked()
     tracked = reg_ids | cand_ids
     print(f"   search rows (unique apps): {len(found)}")
@@ -316,7 +313,8 @@ def main() -> int:
 
     if args.json:
         out = {"registry": registry, "mode": args.mode, "terms": terms,
-               "strong": strong_s, "weak": weak_s,
+               "search_total": len(found), "failed_pages": failed_pages,
+               "strong": strong_s or [], "weak": weak_s or [],
                "unknown_total": len(unknown), "verified": verified}
         # sets are not JSON-serializable
         Path(args.json).write_text(json.dumps(out, indent=1, default=list))
@@ -329,7 +327,7 @@ def main() -> int:
     else:
         print("\nTriage reminder: keep only games where the player RAISES/COMMANDS the dead; "
               "check type=dlc (skip), and the description (store text is the primary source).")
-    return 0
+    return 1 if failed_pages else 0
 
 
 if __name__ == "__main__":

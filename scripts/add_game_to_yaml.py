@@ -360,8 +360,9 @@ Examples:
             print("✗ Deploy skipped: database sync failed — fix the loader error, then re-run with --deploy", file=sys.stderr)
             return 1
         print("✓ Database synced")
-        if deploy():
-            print("✓ Deployed — https://necrotic-realms.vercel.app/")
+        if not deploy():
+            return 1
+        print("✓ Pushed — verify deployment at https://necrotic-realms.vercel.app/")
 
     return 0
 
