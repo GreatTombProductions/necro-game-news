@@ -37,13 +37,13 @@
     "price_notes": null,
     "steam_tags": [
       "Strategy",
-      "Rogue-like",
+      "Roguelike",
       "RPG",
       "Multiplayer",
       "Card Game",
       "Deckbuilding",
       "Roguelike Deckbuilder",
-      "Rogue-lite",
+      "Roguelite",
       "Turn-Based Combat",
       "Card Battler"
     ],
@@ -52,7 +52,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:10.021955",
+    "last_checked": "2027-01-02 02:15:42.959344",
     "update_count": 59,
     "last_update": "2026-11-26 22:42:55",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987303",
@@ -119,7 +119,7 @@
     "aliases": [
       "9th Dawn 3"
     ],
-    "last_checked": "2027-01-01 20:31:11.566353",
+    "last_checked": "2027-01-02 02:15:44.498037",
     "update_count": 14,
     "last_update": "2026-03-24 10:20:03",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365766401",
@@ -171,7 +171,7 @@
       "Dungeon Crawler",
       "Perma Death",
       "Turn-Based",
-      "Rogue-like",
+      "Roguelike",
       "Difficult",
       "Tabletop",
       "2D",
@@ -184,7 +184,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:14.579877",
+    "last_checked": "2027-01-02 02:15:47.455973",
     "update_count": 48,
     "last_update": "2019-01-29 15:25:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2425653583401802187",
@@ -230,7 +230,18 @@
     "release_date": "Oct 9, 2025",
     "price_usd": 14.99,
     "price_notes": null,
-    "steam_tags": [],
+    "steam_tags": [
+      "Beat 'em up",
+      "Roguelite",
+      "Local Co-Op",
+      "Hand-drawn",
+      "Fantasy",
+      "Co-op",
+      "Action",
+      "Adventure",
+      "Side Scroller",
+      "Fighting"
+    ],
     "genres": [
       "Action",
       "Adventure",
@@ -238,7 +249,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:16.038733",
+    "last_checked": "2027-01-02 02:15:48.958610",
     "update_count": 32,
     "last_update": "2025-10-23 06:00:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641440446",
@@ -304,7 +315,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:17.541492",
+    "last_checked": "2027-01-02 02:15:50.470811",
     "update_count": 50,
     "last_update": "2022-03-01 05:06:56",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4246335832526320356",
@@ -368,7 +379,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:19.059271",
+    "last_checked": "2027-01-02 02:15:51.957218",
     "update_count": 52,
     "last_update": "2022-07-15 16:21:04",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4937651144690448979",
@@ -433,7 +444,7 @@
     "aliases": [
       "Age of Wonders IV"
     ],
-    "last_checked": "2027-01-01 20:31:20.553820",
+    "last_checked": "2027-01-02 02:15:53.524011",
     "update_count": 107,
     "last_update": "2026-12-10 15:10:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114675",
@@ -498,7 +509,7 @@
     "aliases": [
       "Age of Wonders 3"
     ],
-    "last_checked": "2027-01-01 20:31:22.027293",
+    "last_checked": "2027-01-02 02:15:54.964126",
     "update_count": 48,
     "last_update": "2017-05-02 08:41:07",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1858142318046008250",
@@ -560,7 +571,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:23.639905",
+    "last_checked": "2027-01-02 02:15:56.473675",
     "update_count": 2,
     "last_update": "2020-05-28 14:00:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3142896212089952946",
@@ -606,13 +617,24 @@
     "release_date": "Oct 15, 2025",
     "price_usd": 7.49,
     "price_notes": null,
-    "steam_tags": [],
+    "steam_tags": [
+      "Action",
+      "Roguelite",
+      "Arcade",
+      "Roguelike",
+      "Bullet Hell",
+      "Action Roguelike",
+      "Shoot 'Em Up",
+      "Top-Down Shooter",
+      "Pixel Graphics",
+      "Top-Down"
+    ],
     "genres": [
       "Action",
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:25.039809",
+    "last_checked": "2027-01-02 02:15:57.946824",
     "update_count": 30,
     "last_update": "2026-11-12 17:52:51",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144183737",
@@ -658,14 +680,25 @@
     "release_date": "Dec 8, 2026",
     "price_usd": 5.99,
     "price_notes": null,
-    "steam_tags": [],
+    "steam_tags": [
+      "Organizing",
+      "Collectathon",
+      "Cleaning",
+      "Simulation",
+      "Relaxing",
+      "First-Person",
+      "Casual",
+      "Physics",
+      "Job Simulator",
+      "Puzzle"
+    ],
     "genres": [
       "Casual",
       "Indie",
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:26.554341",
+    "last_checked": "2027-01-02 02:15:59.473520",
     "update_count": 7,
     "last_update": "2026-12-14 14:48:32",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129287",
@@ -718,8 +751,8 @@
       "Turn-Based Combat",
       "Story Rich",
       "Sexual Content",
-      "CRPG",
       "Fantasy",
+      "CRPG",
       "Adventure",
       "Romance"
     ],
@@ -729,7 +762,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:28.073114",
+    "last_checked": "2027-01-02 02:16:00.950567",
     "update_count": 7,
     "last_update": "2026-03-26 07:40:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365770693",
@@ -796,7 +829,7 @@
       "BG2",
       "BGII"
     ],
-    "last_checked": "2027-01-01 20:31:29.615120",
+    "last_checked": "2027-01-02 02:16:02.448352",
     "update_count": 30,
     "last_update": "2026-06-03 19:10:54",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721185428",
@@ -863,7 +896,7 @@
       "BG1",
       "BGI"
     ],
-    "last_checked": "2027-01-01 20:31:31.035170",
+    "last_checked": "2027-01-02 02:16:03.969505",
     "update_count": 37,
     "last_update": "2026-06-03 19:10:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721185427",
@@ -917,7 +950,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:06.992835",
+    "last_checked": "2027-01-02 02:16:05.474898",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -966,7 +999,7 @@
     "steam_tags": [
       "Multiplayer",
       "Dungeon Crawler",
-      "Rogue-like",
+      "Roguelike",
       "Action Roguelike",
       "Online Co-Op",
       "Local Multiplayer",
@@ -982,7 +1015,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:32.577255",
+    "last_checked": "2027-01-02 02:16:06.953061",
     "update_count": 58,
     "last_update": "2026-04-02 21:15:34",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828894815559198",
@@ -1030,7 +1063,7 @@
     "price_notes": null,
     "steam_tags": [
       "Action Roguelike",
-      "Rogue-lite",
+      "Roguelite",
       "Action",
       "Fantasy",
       "Bullet Hell",
@@ -1048,7 +1081,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:34.039472",
+    "last_checked": "2027-01-02 02:16:08.460233",
     "update_count": 92,
     "last_update": "2026-11-26 12:53:06",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852985201",
@@ -1100,7 +1133,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:35.574294",
+    "last_checked": "2027-01-02 02:16:09.973262",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -1164,7 +1197,7 @@
     "aliases": [
       "Bloons Tower Defense 6"
     ],
-    "last_checked": "2027-01-01 20:31:44.958343",
+    "last_checked": "2027-01-02 02:16:18.962305",
     "update_count": 64,
     "last_update": "2026-09-02 02:00:52",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814438873",
@@ -1189,8 +1222,8 @@
     "external_url": null,
     "name": "Bone Idle",
     "app_type": "game",
-    "short_description": "Put the dead to work. Dig up bones, hire skeletons and watch your horde haul them across 18 floating graveyards. Beat guardians for lasting medals, then perform the Great Ritual and grow a 31-node tree that makes every run stronger. Your workers keep digging while you're away.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/c81a5a5894322475cc70d9f2096d4e10cab1725d/header.jpg?t=1798224504",
+    "short_description": "There's lazy, there's bone idle, and then there's you. Hire skeletons and watch them work, punch the guardians then hire them too, and turn the whole gang loose on the villages of the living. 18 islands, and it all keeps running even while you sleep.",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221700/961b7dade22ecffb876e43e9c380e13f754175a9/header.jpg?t=1798410077",
     "dimension_1": "a",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -1227,7 +1260,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:46.050500",
+    "last_checked": "2027-01-02 02:16:20.782546",
     "update_count": 12,
     "last_update": "2026-12-30 00:17:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776273",
@@ -1282,7 +1315,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:08.477642",
+    "last_checked": "2027-01-02 02:16:21.972496",
     "update_count": 4,
     "last_update": "2024-12-30 06:25:33",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1786573930962030",
@@ -1348,7 +1381,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:47.960104",
+    "last_checked": "2027-01-02 02:16:23.464608",
     "update_count": 20,
     "last_update": "2023-05-20 08:59:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5140340943312921828",
@@ -1401,7 +1434,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:49.041755",
+    "last_checked": "2027-01-02 02:16:25.011100",
     "update_count": 5,
     "last_update": "2026-12-08 18:48:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592381",
@@ -1456,7 +1489,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:50.529214",
+    "last_checked": "2027-01-02 02:16:26.465687",
     "update_count": 10,
     "last_update": "2026-12-12 04:02:53",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122065",
@@ -1506,13 +1539,13 @@
       "Action Roguelike",
       "Bullet Hell",
       "Pixel Graphics",
-      "Rogue-lite",
+      "Roguelite",
       "2D",
-      "Vampire",
+      "Bullet Heaven",
+      "Vampires",
       "Indie",
       "Singleplayer",
-      "Casual",
-      "Arcade"
+      "Casual"
     ],
     "genres": [
       "Action",
@@ -1521,7 +1554,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:52.039977",
+    "last_checked": "2027-01-02 02:16:27.960985",
     "update_count": 52,
     "last_update": "2026-12-07 22:15:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589064",
@@ -1569,7 +1602,7 @@
     "price_notes": null,
     "steam_tags": [
       "Collectathon",
-      "Puzzle-Platformer",
+      "Puzzle Platformer",
       "Singleplayer",
       "2D",
       "Abstract",
@@ -1587,7 +1620,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:55.051460",
+    "last_checked": "2027-01-02 02:16:30.941746",
     "update_count": 55,
     "last_update": "2026-02-26 10:19:21",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806708504",
@@ -1651,7 +1684,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:56.555514",
+    "last_checked": "2027-01-02 02:16:32.472925",
     "update_count": 20,
     "last_update": "2022-11-06 07:06:47",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4732747437213164449",
@@ -1704,7 +1737,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:58.070089",
+    "last_checked": "2027-01-02 02:16:33.948967",
     "update_count": 50,
     "last_update": "2026-10-19 15:35:38",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706690254",
@@ -1772,7 +1805,7 @@
     "aliases": [
       "Castle Crashers"
     ],
-    "last_checked": "2027-01-01 20:32:01.058491",
+    "last_checked": "2027-01-02 02:16:36.965176",
     "update_count": 49,
     "last_update": "2026-07-13 21:14:58",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1837955055364262",
@@ -1836,7 +1869,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:10.009130",
+    "last_checked": "2027-01-02 02:16:40.151927",
     "update_count": 2,
     "last_update": null,
     "last_update_url": null,
@@ -1898,7 +1931,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:04.090370",
+    "last_checked": "2027-01-02 02:16:41.451391",
     "update_count": 19,
     "last_update": "2024-04-17 07:46:42",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5762994032387456863",
@@ -1953,7 +1986,7 @@
       "4X",
       "Singleplayer",
       "Multiplayer",
-      "Rogue-like",
+      "Roguelike",
       "Magic"
     ],
     "genres": [
@@ -1961,7 +1994,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:05.533292",
+    "last_checked": "2027-01-02 02:16:42.977253",
     "update_count": 50,
     "last_update": "2019-03-16 11:43:46",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3140604542249418681",
@@ -2027,7 +2060,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:07.084194",
+    "last_checked": "2027-01-02 02:16:44.472622",
     "update_count": 40,
     "last_update": "2025-05-30 03:10:33",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1800991756340220",
@@ -2090,7 +2123,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:08.589532",
+    "last_checked": "2027-01-02 02:16:45.998327",
     "update_count": 59,
     "last_update": "2025-11-07 09:38:35",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815580768300899",
@@ -2143,7 +2176,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:10.025854",
+    "last_checked": "2027-01-02 02:16:47.452993",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -2207,7 +2240,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:11.533051",
+    "last_checked": "2027-01-02 02:16:48.965894",
     "update_count": 52,
     "last_update": "2026-08-12 17:45:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183774368",
@@ -2259,7 +2292,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:13.046719",
+    "last_checked": "2027-01-02 02:16:50.448744",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -2312,7 +2345,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:14.545848",
+    "last_checked": "2027-01-02 02:16:51.951906",
     "update_count": 7,
     "last_update": "2026-02-13 05:17:06",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1824644522837935",
@@ -2363,7 +2396,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:16.060414",
+    "last_checked": "2027-01-02 02:16:53.454813",
     "update_count": 74,
     "last_update": "2026-09-30 04:28:36",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656376079",
@@ -2410,13 +2443,13 @@
     "price_usd": 9.99,
     "price_notes": null,
     "steam_tags": [
-      "Base-Building",
+      "Base Building",
       "Action Roguelike",
       "Cute",
       "Cult",
       "Singleplayer",
       "Dungeon Crawler",
-      "Rogue-lite",
+      "Roguelite",
       "Colony Sim",
       "Character Customization",
       "Dark Humor"
@@ -2428,7 +2461,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:17.541144",
+    "last_checked": "2027-01-02 02:16:54.954250",
     "update_count": 63,
     "last_update": "2026-12-19 11:33:57",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740965",
@@ -2487,7 +2520,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:19.025380",
+    "last_checked": "2027-01-02 02:16:56.515245",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -2552,7 +2585,7 @@
       "Dark Souls 3",
       "Dark Souls III"
     ],
-    "last_checked": "2027-01-01 20:32:20.554916",
+    "last_checked": "2027-01-02 02:16:57.969797",
     "update_count": 7,
     "last_update": "2023-01-12 02:15:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5035620840530596356",
@@ -2618,7 +2651,7 @@
     "aliases": [
       "Darksiders 2 Deathinitive Edition"
     ],
-    "last_checked": "2027-01-01 20:32:23.539168",
+    "last_checked": "2027-01-02 02:17:00.961684",
     "update_count": 11,
     "last_update": "2018-11-27 10:04:35",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2415514774187448841",
@@ -2680,7 +2713,7 @@
       "Action"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:25.090907",
+    "last_checked": "2027-01-02 02:17:02.484420",
     "update_count": 115,
     "last_update": "2026-12-17 16:02:46",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
@@ -2743,7 +2776,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:26.763015",
+    "last_checked": "2027-01-02 02:17:03.989723",
     "update_count": 43,
     "last_update": "2026-11-26 17:18:06",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986177",
@@ -2793,7 +2826,7 @@
       "Early Access",
       "Action Roguelike",
       "Bullet Hell",
-      "Rogue-lite",
+      "Roguelite",
       "Pixel Graphics",
       "RPG",
       "Bullet Heaven",
@@ -2809,7 +2842,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:28.050275",
+    "last_checked": "2027-01-02 02:17:05.465154",
     "update_count": 48,
     "last_update": "2025-12-17 12:10:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365087922",
@@ -2863,7 +2896,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:29.681991",
+    "last_checked": "2027-01-02 02:17:06.947539",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -2910,9 +2943,9 @@
     "price_usd": 6.99,
     "price_notes": null,
     "steam_tags": [
-      "Rogue-lite",
+      "Roguelite",
       "Deckbuilding",
-      "Base-Building",
+      "Base Building",
       "Card Battler",
       "Strategy",
       "Turn-Based Tactics",
@@ -2927,7 +2960,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:31.051759",
+    "last_checked": "2027-01-02 02:17:08.449609",
     "update_count": 107,
     "last_update": "2026-11-06 16:11:52",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643345938",
@@ -2980,7 +3013,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:32.530294",
+    "last_checked": "2027-01-02 02:17:09.958233",
     "update_count": 15,
     "last_update": "2026-05-05 11:56:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1831432155579605",
@@ -3030,7 +3063,7 @@
       "Card Battler",
       "Deckbuilding",
       "Dark",
-      "Rogue-lite",
+      "Roguelite",
       "Card Game",
       "Turn-Based Strategy",
       "Turn-Based Combat",
@@ -3044,7 +3077,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:34.087350",
+    "last_checked": "2027-01-02 02:17:11.460616",
     "update_count": 4,
     "last_update": "2026-11-28 17:43:33",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852993478",
@@ -3110,7 +3143,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:11.510627",
+    "last_checked": "2027-01-02 02:17:12.947440",
     "update_count": 2,
     "last_update": "2024-09-19 11:58:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6341720536502169000",
@@ -3166,7 +3199,7 @@
       "Diablo II Resurrected",
       "Diablo 2: Resurrected"
     ],
-    "last_checked": "2027-01-01 20:31:04.700113",
+    "last_checked": "2027-01-02 02:15:38.099049",
     "update_count": 32,
     "last_update": "2026-04-01 18:50:33",
     "last_update_url": "https://news.blizzard.com/en-us/article/24271875/reign-of-the-warlock-3-1-2-patch-notes",
@@ -3224,7 +3257,7 @@
       "Diablo 3: Rise of the Necromancer",
       "Diablo III: Rise of the Necromancer"
     ],
-    "last_checked": "2027-01-01 20:31:02.389867",
+    "last_checked": "2027-01-02 02:15:35.917866",
     "update_count": 26,
     "last_update": "2024-09-13 17:00:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24135096/diablo-iii-ptr-2-7-8-has-concluded",
@@ -3276,7 +3309,7 @@
       "Mobile"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:03.369635",
+    "last_checked": "2027-01-02 02:15:36.742988",
     "update_count": 64,
     "last_update": "2026-01-27 18:00:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24244401/diablo-immortal-bug-fixes-and-patch-notes-for-all-platforms",
@@ -3347,7 +3380,7 @@
       "D4",
       "Diablo IV"
     ],
-    "last_checked": "2027-01-01 20:32:35.546569",
+    "last_checked": "2027-01-02 02:17:14.295572",
     "update_count": 18,
     "last_update": "2026-12-01 19:31:40",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004681",
@@ -3402,7 +3435,7 @@
       "Action RPG",
       "Hack and Slash",
       "Fantasy",
-      "Rogue-like",
+      "Roguelike",
       "Dungeon Crawler"
     ],
     "genres": [
@@ -3411,7 +3444,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:37.032077",
+    "last_checked": "2027-01-02 02:17:15.947805",
     "update_count": 7,
     "last_update": "2012-08-22 12:28:00",
     "last_update_url": "http://store.steampowered.com/news/8703/",
@@ -3478,7 +3511,7 @@
       "Disciples 2: Gallean's Return",
       "Disciples II: Gallean's Return"
     ],
-    "last_checked": "2027-01-01 20:32:38.796266",
+    "last_checked": "2027-01-02 02:17:17.527007",
     "update_count": 2,
     "last_update": null,
     "last_update_url": null,
@@ -3542,7 +3575,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:40.045732",
+    "last_checked": "2027-01-02 02:17:18.951492",
     "update_count": 8,
     "last_update": "2021-09-02 09:08:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4020014099088678021",
@@ -3605,7 +3638,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:41.649897",
+    "last_checked": "2027-01-02 02:17:20.566885",
     "update_count": 48,
     "last_update": "2019-08-16 06:26:44",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3556075649722956345",
@@ -3668,7 +3701,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:43.265221",
+    "last_checked": "2027-01-02 02:17:22.027539",
     "update_count": 48,
     "last_update": "2020-12-13 09:12:06",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3879252510642674769",
@@ -3730,7 +3763,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:46.282063",
+    "last_checked": "2027-01-02 02:17:24.962497",
     "update_count": 3,
     "last_update": null,
     "last_update_url": null,
@@ -3797,7 +3830,7 @@
     "aliases": [
       "Dragon Age: Inquisition"
     ],
-    "last_checked": "2027-01-01 20:32:47.530537",
+    "last_checked": "2027-01-02 02:17:26.553728",
     "update_count": 3,
     "last_update": null,
     "last_update_url": null,
@@ -3864,7 +3897,7 @@
     "aliases": [
       "Dragon Age: The Veilguard"
     ],
-    "last_checked": "2027-01-01 20:32:49.066184",
+    "last_checked": "2027-01-02 02:17:28.102152",
     "update_count": 14,
     "last_update": "2025-01-23 18:18:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1789580505311881",
@@ -3917,7 +3950,7 @@
       "Dungeon Crawler",
       "Magic",
       "Action RPG",
-      "Rogue-like",
+      "Roguelike",
       "RPG",
       "2D",
       "Top-Down"
@@ -3927,7 +3960,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:52.055459",
+    "last_checked": "2027-01-02 02:17:31.063977",
     "update_count": 20,
     "last_update": "2024-06-30 04:49:25",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5842939267320272723",
@@ -3977,7 +4010,7 @@
       "Strategy RPG",
       "Auto Battler",
       "Deckbuilding",
-      "Rogue-like",
+      "Roguelike",
       "Perma Death",
       "RPG",
       "Strategy",
@@ -3991,7 +4024,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:53.931956",
+    "last_checked": "2027-01-02 02:17:32.600248",
     "update_count": 45,
     "last_update": "2023-08-18 03:04:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5127964289176078284",
@@ -4045,7 +4078,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:55.049608",
+    "last_checked": "2027-01-02 02:17:34.071169",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -4109,7 +4142,7 @@
     "aliases": [
       "Dungeon Siege 1"
     ],
-    "last_checked": "2027-01-01 20:32:56.614911",
+    "last_checked": "2027-01-02 02:17:35.579966",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -4173,7 +4206,7 @@
     "aliases": [
       "Dungeon Siege 2"
     ],
-    "last_checked": "2027-01-01 20:32:58.069866",
+    "last_checked": "2027-01-02 02:17:37.106726",
     "update_count": 3,
     "last_update": null,
     "last_update_url": null,
@@ -4226,8 +4259,8 @@
       "Dungeon Crawler",
       "Indie",
       "Action",
-      "Rogue-like",
-      "Rogue-lite",
+      "Roguelike",
+      "Roguelite",
       "Adventure",
       "Hack and Slash"
     ],
@@ -4238,7 +4271,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:32:59.690254",
+    "last_checked": "2027-01-02 02:17:38.599401",
     "update_count": 50,
     "last_update": "2018-02-26 14:35:12",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2361446846782055248",
@@ -4286,7 +4319,7 @@
     "price_notes": null,
     "steam_tags": [
       "Traditional Roguelike",
-      "Rogue-like",
+      "Roguelike",
       "Grid-Based Movement",
       "RPG",
       "Turn-Based",
@@ -4303,7 +4336,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:01.133401",
+    "last_checked": "2027-01-02 02:17:40.052017",
     "update_count": 53,
     "last_update": "2027-01-01 18:56:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463785793",
@@ -4356,7 +4389,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:02.557955",
+    "last_checked": "2027-01-02 02:17:41.594515",
     "update_count": 9,
     "last_update": "2026-08-06 19:08:13",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314342633",
@@ -4419,7 +4452,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:04.042591",
+    "last_checked": "2027-01-02 02:17:43.055186",
     "update_count": 59,
     "last_update": "2025-12-09 06:01:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818118366185468",
@@ -4469,20 +4502,20 @@
       "Souls-like",
       "Online Co-Op",
       "Multiplayer",
-      "Rogue-like",
+      "Roguelike",
       "Co-op",
       "Singleplayer",
       "PvE",
       "Action",
       "Third Person",
-      "Rogue-lite"
+      "Roguelite"
     ],
     "genres": [
       "Action",
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:07.118725",
+    "last_checked": "2027-01-02 02:17:46.038092",
     "update_count": 26,
     "last_update": "2026-01-16 01:24:02",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921815369",
@@ -4549,7 +4582,7 @@
     "aliases": [
       "EVERSPACE 2"
     ],
-    "last_checked": "2027-01-01 20:33:08.553144",
+    "last_checked": "2027-01-02 02:17:47.551239",
     "update_count": 48,
     "last_update": "2026-09-29 16:00:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498234352",
@@ -4612,7 +4645,7 @@
     "aliases": [
       "Eador Imperium"
     ],
-    "last_checked": "2027-01-01 20:33:10.116179",
+    "last_checked": "2027-01-02 02:17:49.130056",
     "update_count": 50,
     "last_update": "2018-03-22 05:47:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4249665521684542827",
@@ -4679,7 +4712,7 @@
       "Eador Masters of the Broken World",
       "Eador: Masters of the Broken World"
     ],
-    "last_checked": "2027-01-01 20:33:11.623042",
+    "last_checked": "2027-01-02 02:17:50.569929",
     "update_count": 50,
     "last_update": "2018-01-31 01:27:57",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571572130250382",
@@ -4731,7 +4764,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:14.544758",
+    "last_checked": "2027-01-02 02:17:53.560347",
     "update_count": 6,
     "last_update": "2026-04-20 17:19:38",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830163047266346",
@@ -4798,7 +4831,7 @@
     "aliases": [
       "Enderal Forgotten Stories"
     ],
-    "last_checked": "2027-01-01 20:33:16.056793",
+    "last_checked": "2027-01-02 02:17:55.033713",
     "update_count": 44,
     "last_update": "2022-07-25 10:27:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4598755821880377965",
@@ -4842,7 +4875,7 @@
     "developer": "Miro Haverinen",
     "publisher": "Happy Paintings",
     "release_date": "Jan 21, 2019",
-    "price_usd": 7.99,
+    "price_usd": 5.59,
     "price_notes": null,
     "steam_tags": [],
     "genres": [
@@ -4851,7 +4884,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:17.571379",
+    "last_checked": "2027-01-02 02:17:56.539711",
     "update_count": 10,
     "last_update": "2021-01-11 04:45:13",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3942305442259331157",
@@ -4899,10 +4932,10 @@
     "price_notes": null,
     "steam_tags": [
       "RPG",
-      "Rogue-like",
+      "Roguelike",
       "Vampires",
       "Turn-Based Strategy",
-      "Base-Building",
+      "Base Building",
       "Singleplayer",
       "Turn-Based Tactics",
       "2D",
@@ -4914,7 +4947,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:19.081431",
+    "last_checked": "2027-01-02 02:17:58.054762",
     "update_count": 49,
     "last_update": "2024-10-18 20:16:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6212244583180293240",
@@ -4967,7 +5000,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:20.588226",
+    "last_checked": "2027-01-02 02:17:59.570618",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -5022,7 +5055,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:22.075381",
+    "last_checked": "2027-01-02 02:18:01.072288",
     "update_count": 14,
     "last_update": "2026-06-18 22:51:56",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199305477",
@@ -5085,7 +5118,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:23.542112",
+    "last_checked": "2027-01-02 02:18:02.556118",
     "update_count": 47,
     "last_update": "2021-11-24 10:00:24",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224935490632803876",
@@ -5148,7 +5181,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:13.007419",
+    "last_checked": "2027-01-02 02:18:04.063622",
     "update_count": 3,
     "last_update": null,
     "last_update_url": null,
@@ -5211,7 +5244,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:25.145913",
+    "last_checked": "2027-01-02 02:18:05.569110",
     "update_count": 91,
     "last_update": "2026-12-16 16:05:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725001",
@@ -5264,7 +5297,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:14.484503",
+    "last_checked": "2027-01-02 02:18:07.062004",
     "update_count": 8,
     "last_update": "2025-10-19 12:33:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1813674389031997",
@@ -5317,7 +5350,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:26.592449",
+    "last_checked": "2027-01-02 02:18:08.552457",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -5379,7 +5412,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:28.030640",
+    "last_checked": "2027-01-02 02:18:10.075404",
     "update_count": 50,
     "last_update": "2024-01-29 20:03:53",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5519792046265140633",
@@ -5433,13 +5466,13 @@
       "Strategy RPG",
       "Turn-Based",
       "Wargame",
-      "Rogue-like"
+      "Roguelike"
     ],
     "genres": [
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:29.571475",
+    "last_checked": "2027-01-02 02:18:11.568834",
     "update_count": 15,
     "last_update": "2020-06-01 11:57:32",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3142896212104099727",
@@ -5491,11 +5524,11 @@
       "Classic",
       "Atmospheric",
       "Singleplayer",
-      "Fantasy",
       "Gothic",
+      "Fantasy",
       "Third Person",
-      "Action",
-      "Medieval"
+      "Medieval",
+      "Action"
     ],
     "genres": [
       "Action",
@@ -5504,7 +5537,7 @@
     "aliases": [
       "Gothic 1"
     ],
-    "last_checked": "2027-01-01 20:33:31.059075",
+    "last_checked": "2027-01-02 02:18:13.060549",
     "update_count": 22,
     "last_update": "2026-06-05 19:00:20",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721191467",
@@ -5559,7 +5592,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:32.553770",
+    "last_checked": "2027-01-02 02:18:14.569221",
     "update_count": 11,
     "last_update": "2026-12-26 22:40:01",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463766510",
@@ -5624,7 +5657,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:34.178113",
+    "last_checked": "2027-01-02 02:18:16.065071",
     "update_count": 44,
     "last_update": "2021-10-27 10:02:30",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4186652357020988280",
@@ -5677,7 +5710,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:35.545849",
+    "last_checked": "2027-01-02 02:18:17.536667",
     "update_count": 23,
     "last_update": "2026-10-13 17:01:58",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067944341",
@@ -5726,10 +5759,10 @@
     "steam_tags": [
       "Strategy",
       "Card Game",
-      "Rogue-like",
+      "Roguelike",
       "Turn-Based Strategy",
       "Card Battler",
-      "Rogue-lite",
+      "Roguelite",
       "2D",
       "Pixel Graphics",
       "Atmospheric",
@@ -5741,7 +5774,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:37.075710",
+    "last_checked": "2027-01-02 02:18:19.053118",
     "update_count": 28,
     "last_update": "2026-11-04 22:38:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880480944",
@@ -5787,14 +5820,25 @@
     "release_date": "May 11, 2026",
     "price_usd": 7.69,
     "price_notes": null,
-    "steam_tags": [],
+    "steam_tags": [
+      "Cozy",
+      "Farming Sim",
+      "Idler",
+      "Relaxing",
+      "LGBTQ+",
+      "Cute",
+      "Life Sim",
+      "Story Rich",
+      "Casual",
+      "Visual Novel"
+    ],
     "genres": [
       "Casual",
       "Indie",
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:38.554201",
+    "last_checked": "2027-01-02 02:18:20.581733",
     "update_count": 29,
     "last_update": "2026-06-02 18:01:50",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530900923",
@@ -5859,7 +5903,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:40.055941",
+    "last_checked": "2027-01-02 02:18:22.073229",
     "update_count": 63,
     "last_update": "2026-10-08 22:34:30",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067931370",
@@ -5910,7 +5954,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:42.967301",
+    "last_checked": "2027-01-02 02:18:25.065255",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -5977,7 +6021,7 @@
     "aliases": [
       "Guild Wars 2"
     ],
-    "last_checked": "2027-01-01 20:33:44.450966",
+    "last_checked": "2027-01-02 02:18:26.548580",
     "update_count": 88,
     "last_update": "2026-10-13 18:00:21",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067944573",
@@ -6003,7 +6047,7 @@
     "name": "Guild Wars\u00ae Reforged",
     "app_type": "game",
     "short_description": "Step into Guild Wars Reforged, the award-winning online roleplaying game enjoyed by millions, now re-energized with system enhancements and Steam Deck verified. Experience the complete saga\u2014 from the fall of Ascalon to the desperate stand against Nightfall. Your adventure is just getting started!",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/5f0f8576c22f454f004d280d0ec19474a547e630/header.jpg?t=1793905188",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/5f0f8576c22f454f004d280d0ec19474a547e630/header.jpg?t=1798583079",
     "dimension_1": "a",
     "dimension_2": "character",
     "dimension_3": "explicit",
@@ -6045,7 +6089,7 @@
       "Guild Wars",
       "Guild Wars 1"
     ],
-    "last_checked": "2027-01-01 20:33:45.978513",
+    "last_checked": "2027-01-02 02:18:28.083967",
     "update_count": 45,
     "last_update": "2026-09-30 20:50:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378673",
@@ -6093,8 +6137,8 @@
     "price_notes": null,
     "steam_tags": [
       "Action",
-      "Rogue-like",
-      "Rogue-lite",
+      "Roguelike",
+      "Roguelite",
       "Hack and Slash",
       "Mythology",
       "Action Roguelike",
@@ -6111,7 +6155,7 @@
     "aliases": [
       "Hades 2"
     ],
-    "last_checked": "2027-01-01 20:33:47.514700",
+    "last_checked": "2027-01-02 02:18:29.541861",
     "update_count": 41,
     "last_update": "2026-07-28 19:03:11",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839041357038855",
@@ -6174,7 +6218,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:48.986545",
+    "last_checked": "2027-01-02 02:18:31.089932",
     "update_count": 21,
     "last_update": "2025-02-19 15:28:38",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1792116353162110",
@@ -6237,7 +6281,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:50.490012",
+    "last_checked": "2027-01-02 02:18:32.604847",
     "update_count": 7,
     "last_update": "2025-02-19 15:30:30",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1792116353162111",
@@ -6293,14 +6337,14 @@
       "2D Platformer",
       "Dark Humor",
       "Cartoony",
-      "Rogue-like"
+      "Roguelike"
     ],
     "genres": [
       "Action",
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:51.941177",
+    "last_checked": "2027-01-02 02:18:34.036278",
     "update_count": 49,
     "last_update": "2024-03-20 10:56:20",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5686430301715038955",
@@ -6354,7 +6398,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:53.464531",
+    "last_checked": "2027-01-02 02:18:35.580993",
     "update_count": 27,
     "last_update": "2026-01-29 18:47:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198603082",
@@ -6406,7 +6450,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:08.348498",
+    "last_checked": "2027-01-02 02:15:42.092398",
     "update_count": 89,
     "last_update": "2026-12-10 16:55:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24323167/37-2-2-patch-notes",
@@ -6432,7 +6476,7 @@
     "name": "Hell Clock",
     "app_type": "game",
     "short_description": "Forge powerful builds with endless loot in this relentless combination of Roguelike and ARPG. Blast through dungeons and unleash inhuman powers in a dark fantasy twist on Brazil\u2019s War of Canudos.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/ad535db40678e4c07263cd6378194d2f3924a36b/header_alt_assets_0.jpg?t=1794235130",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/c3310d934da14b8f013bc37f9fb94c114aaed3c3/header.jpg?t=1794235130",
     "dimension_1": "c",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -6472,7 +6516,7 @@
     "aliases": [
       "Hellclock"
     ],
-    "last_checked": "2027-01-01 20:33:54.974170",
+    "last_checked": "2027-01-02 02:18:37.054809",
     "update_count": 77,
     "last_update": "2026-11-04 16:38:44",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479619",
@@ -6524,7 +6568,7 @@
       "Adventure"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:56.584337",
+    "last_checked": "2027-01-02 02:18:38.550179",
     "update_count": 6,
     "last_update": "2026-11-30 10:00:59",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998178",
@@ -6578,7 +6622,7 @@
       "RPG",
       "Multiplayer",
       "Co-op",
-      "Rogue-like",
+      "Roguelike",
       "Action",
       "Top-Down"
     ],
@@ -6590,7 +6634,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:57.965580",
+    "last_checked": "2027-01-02 02:18:40.057067",
     "update_count": 68,
     "last_update": "2026-11-03 08:14:10",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302250923",
@@ -6653,7 +6697,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:33:59.478835",
+    "last_checked": "2027-01-02 02:18:41.562250",
     "update_count": 46,
     "last_update": "2025-03-31 06:13:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1795283637948657",
@@ -6712,7 +6756,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:00.940994",
+    "last_checked": "2027-01-02 02:18:43.087330",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -6773,7 +6817,7 @@
       "HOMM Olden Era",
       "Heroes of Might & Magic: Olden Era"
     ],
-    "last_checked": "2027-01-01 20:34:02.446742",
+    "last_checked": "2027-01-02 02:18:44.552294",
     "update_count": 91,
     "last_update": "2026-11-13 15:09:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144187398",
@@ -6824,7 +6868,7 @@
       "MOBA"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:01.709076",
+    "last_checked": "2027-01-02 02:15:34.793707",
     "update_count": 19,
     "last_update": "2026-11-23 18:09:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24315644/heroes-of-the-storm-live-patch-notes-november-23-2026",
@@ -6892,7 +6936,7 @@
       "Heroes of Might & Magic 3 HD Edition",
       "Heroes of Might & Magic III HD Edition"
     ],
-    "last_checked": "2027-01-01 20:34:03.971987",
+    "last_checked": "2027-01-02 02:18:46.179104",
     "update_count": 17,
     "last_update": "2015-04-09 10:13:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/517127039058299657",
@@ -6957,7 +7001,7 @@
     "aliases": [
       "Icewind Dale"
     ],
-    "last_checked": "2027-01-01 20:34:05.534443",
+    "last_checked": "2027-01-02 02:18:47.559379",
     "update_count": 20,
     "last_update": "2026-06-03 19:11:07",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721185429",
@@ -7011,7 +7055,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:07.174160",
+    "last_checked": "2027-01-02 02:18:49.095300",
     "update_count": 5,
     "last_update": "2026-10-27 16:40:25",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114049369",
@@ -7077,7 +7121,7 @@
     "aliases": [
       "Immortal Realms Vampire Wars"
     ],
-    "last_checked": "2027-01-01 20:34:08.538932",
+    "last_checked": "2027-01-02 02:18:50.543551",
     "update_count": 20,
     "last_update": "2019-10-24 10:00:30",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2504491307404127320",
@@ -7141,7 +7185,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:11.446343",
+    "last_checked": "2027-01-02 02:18:53.566258",
     "update_count": 32,
     "last_update": "2018-11-19 07:40:25",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4249665521687633667",
@@ -7167,7 +7211,7 @@
     "name": "Infinite Night 2",
     "app_type": "game",
     "short_description": "Stand your ground as Kael in a single-player dark fantasy action RPG. Evade the surrounding horde, turn gear and orbs into a focused build, choose mastery nodes, and break through to each boss.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/adb2f7b44a169f9417245300a3d67c7d0b8e1873/header.jpg?t=1796001127",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389000/adb2f7b44a169f9417245300a3d67c7d0b8e1873/header.jpg?t=1798350544",
     "dimension_1": "d",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -7182,8 +7226,8 @@
     "hemomancy": null,
     "hemomancy_notes": "",
     "date_updated": "2026-12-11",
-    "developer": "SUHO LEE",
-    "publisher": "SUHO LEE",
+    "developer": "DodoSoft",
+    "publisher": "DodoSoft",
     "release_date": "Nov 29, 2026",
     "price_usd": 3.99,
     "price_notes": null,
@@ -7194,7 +7238,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:12.995514",
+    "last_checked": "2027-01-02 02:18:55.084408",
     "update_count": 1,
     "last_update": "2026-11-29 23:24:52",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996920",
@@ -7246,7 +7290,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:14.480295",
+    "last_checked": "2027-01-02 02:18:56.571164",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -7297,10 +7341,10 @@
       "Strategy",
       "Indie",
       "Turn-Based Combat",
-      "Rogue-like",
+      "Roguelike",
       "Villain Protagonist",
       "Dark Fantasy",
-      "Rogue-lite",
+      "Roguelite",
       "Dark",
       "Turn-Based"
     ],
@@ -7310,7 +7354,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:15.988827",
+    "last_checked": "2027-01-02 02:18:58.060107",
     "update_count": 46,
     "last_update": "2020-12-22 10:05:15",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3917534300066725100",
@@ -7374,7 +7418,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:17.453294",
+    "last_checked": "2027-01-02 02:18:59.564358",
     "update_count": 47,
     "last_update": "2024-11-06 12:32:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6148070194801572967",
@@ -7423,10 +7467,10 @@
     "steam_tags": [
       "Indie",
       "Action Roguelike",
-      "Rogue-lite",
+      "Roguelite",
       "Bullet Hell",
       "Action",
-      "Rogue-like",
+      "Roguelike",
       "Action RPG",
       "Singleplayer",
       "Casual",
@@ -7438,7 +7482,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:18.954728",
+    "last_checked": "2027-01-02 02:19:01.040896",
     "update_count": 67,
     "last_update": "2026-11-04 10:22:01",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880478399",
@@ -7492,7 +7536,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:20.460646",
+    "last_checked": "2027-01-02 02:19:02.556598",
     "update_count": 58,
     "last_update": "2026-12-25 06:37:15",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463761629",
@@ -7541,14 +7585,14 @@
     "steam_tags": [
       "Underground",
       "Simulation",
-      "Rogue-like",
+      "Roguelike",
       "Villain Protagonist",
       "Procedural Generation",
       "Retro",
       "Moddable",
       "Zombies",
       "Vampires",
-      "Base-Building"
+      "Base Building"
     ],
     "genres": [
       "RPG",
@@ -7556,7 +7600,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:21.995522",
+    "last_checked": "2027-01-02 02:19:04.040804",
     "update_count": 48,
     "last_update": "2025-08-28 03:25:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809235871582784",
@@ -7618,7 +7662,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:23.467830",
+    "last_checked": "2027-01-02 02:19:05.564861",
     "update_count": 81,
     "last_update": "2026-12-10 14:30:49",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114502",
@@ -7682,7 +7726,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:24.954023",
+    "last_checked": "2027-01-02 02:19:07.085174",
     "update_count": 21,
     "last_update": "2025-12-23 23:27:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365105869",
@@ -7708,7 +7752,7 @@
     "name": "Last Epoch",
     "app_type": "game",
     "short_description": "Uncover the Past, Reforge the Future. Ascend into one of 15 mastery classes and explore dangerous dungeons, hunt epic loot, craft legendary weapons, and wield the power of over a hundred transformative skill trees. Last Epoch is being developed by a team of passionate Action RPG enthusiasts.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/3640a35d7cb9775cde6d9bfe23f1b1d8bab6fe17/header_alt_assets_2.jpg?t=1792426633",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/68e9c29ee435015c00d2f200d13389e0ccc5bd2f/header.jpg?t=1792426633",
     "dimension_1": "a",
     "dimension_2": "character",
     "dimension_3": "explicit",
@@ -7747,7 +7791,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:26.476116",
+    "last_checked": "2027-01-02 02:19:08.586177",
     "update_count": 90,
     "last_update": "2026-12-08 20:08:08",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592710",
@@ -7800,7 +7844,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:28.101776",
+    "last_checked": "2027-01-02 02:19:10.238372",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -7852,7 +7896,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:29.472321",
+    "last_checked": "2027-01-02 02:19:11.560782",
     "update_count": 3,
     "last_update": "2026-06-20 21:16:39",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199309924",
@@ -7903,7 +7947,7 @@
       "Adventure"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:30.985116",
+    "last_checked": "2027-01-02 02:19:13.078461",
     "update_count": 1,
     "last_update": "2024-05-25 04:04:08",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5741605105612854863",
@@ -7967,7 +8011,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:32.469072",
+    "last_checked": "2027-01-02 02:19:14.462483",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -8015,10 +8059,10 @@
     "price_notes": null,
     "steam_tags": [
       "Tactical",
-      "Rogue-like",
+      "Roguelike",
       "Pixel Graphics",
       "Deckbuilding",
-      "Rogue-lite",
+      "Roguelite",
       "Indie",
       "Choices Matter",
       "Resource Management",
@@ -8031,7 +8075,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:34.054515",
+    "last_checked": "2027-01-02 02:19:15.982481",
     "update_count": 14,
     "last_update": "2024-05-02 12:13:16",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5766372999944520341",
@@ -8081,7 +8125,7 @@
       "Early Access",
       "Open World Survival Craft",
       "Action RPG",
-      "Base-Building",
+      "Base Building",
       "Dark Fantasy",
       "Survival",
       "Villain Protagonist",
@@ -8097,7 +8141,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:35.452523",
+    "last_checked": "2027-01-02 02:19:17.469450",
     "update_count": 23,
     "last_update": "2026-12-15 15:05:12",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133613",
@@ -8150,7 +8194,7 @@
       "Economy",
       "Management",
       "Medieval",
-      "Base-Building",
+      "Base Building",
       "PvP",
       "RTS",
       "Strategy"
@@ -8161,7 +8205,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:36.962426",
+    "last_checked": "2027-01-02 02:19:18.959353",
     "update_count": 50,
     "last_update": "2025-08-20 08:21:40",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1808601382413664",
@@ -8227,7 +8271,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:38.475466",
+    "last_checked": "2027-01-02 02:19:20.455990",
     "update_count": 79,
     "last_update": "2025-12-24 09:57:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365107050",
@@ -8253,7 +8297,7 @@
     "name": "Lost Castle 2",
     "app_type": "game",
     "short_description": "&quot;Lost Castle 2&quot; is a 2D Beat'em up Rogue-Lite game. Explore abundant treasures and items to enhance yourself, master various weapons to showcase your skills, and challenge powerful monsters to demonstrate your strength. A new adventure is calling for treasure hunters!",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445690/ee347a1b7543bb7c34eec821bbbfced8e5433273/header_alt_assets_2.jpg?t=1798190478",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445690/f6619cdbb283b34d8fc5bdd12472127a2efd0866/header.jpg?t=1798190478",
     "dimension_1": "c",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -8278,9 +8322,9 @@
       "Multiplayer",
       "Local Co-Op",
       "Singleplayer",
-      "Rogue-like",
+      "Roguelike",
       "Online Co-Op",
-      "Rogue-lite",
+      "Roguelite",
       "Action Roguelike",
       "Beat 'em up",
       "Action"
@@ -8292,7 +8336,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:39.967536",
+    "last_checked": "2027-01-02 02:19:21.952644",
     "update_count": 68,
     "last_update": "2026-12-18 10:56:47",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736268",
@@ -8348,7 +8392,7 @@
       "Tactical RPG",
       "RPG",
       "Strategy RPG",
-      "Rogue-lite"
+      "Roguelite"
     ],
     "genres": [
       "Indie",
@@ -8358,7 +8402,7 @@
     "aliases": [
       "Lost Eidolons Veil of the Witch"
     ],
-    "last_checked": "2027-01-01 20:34:41.518060",
+    "last_checked": "2027-01-02 02:19:23.482124",
     "update_count": 64,
     "last_update": "2026-03-04 17:48:37",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1826362059919759",
@@ -8425,7 +8469,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:43.063603",
+    "last_checked": "2027-01-02 02:19:24.965540",
     "update_count": 58,
     "last_update": "2026-11-21 01:44:06",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110434176",
@@ -8489,7 +8533,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:44.467064",
+    "last_checked": "2027-01-02 02:19:26.460811",
     "update_count": 51,
     "last_update": "2026-04-14 18:27:00",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1829528821318316",
@@ -8537,7 +8581,7 @@
     "price_notes": null,
     "steam_tags": [
       "Turn-Based Tactics",
-      "Rogue-lite",
+      "Roguelite",
       "Cats",
       "Dark Humor",
       "Turn-Based Strategy",
@@ -8555,7 +8599,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:45.974619",
+    "last_checked": "2027-01-02 02:19:27.970088",
     "update_count": 36,
     "last_update": "2026-12-21 05:06:00",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746217",
@@ -8624,7 +8668,7 @@
       "Middle Earth: Shadow of War",
       "Middle Earth Shadow of War"
     ],
-    "last_checked": "2027-01-01 20:34:47.482936",
+    "last_checked": "2027-01-02 02:19:29.470451",
     "update_count": 19,
     "last_update": "2018-08-15 11:39:20",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2444779293759030044",
@@ -8677,7 +8721,7 @@
       "Management",
       "Simulation",
       "Nonlinear",
-      "Base-Building",
+      "Base Building",
       "Crafting",
       "Dragons",
       "Tactical RPG"
@@ -8686,7 +8730,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:49.175447",
+    "last_checked": "2027-01-02 02:19:30.983045",
     "update_count": 49,
     "last_update": "2025-05-12 09:32:39",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1799088287962931",
@@ -8735,7 +8779,7 @@
     "steam_tags": [
       "Strategy",
       "Card Game",
-      "Rogue-like",
+      "Roguelike",
       "Turn-Based Strategy",
       "Turn-Based Tactics",
       "Demons",
@@ -8749,7 +8793,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:50.460657",
+    "last_checked": "2027-01-02 02:19:32.470225",
     "update_count": 66,
     "last_update": "2026-11-13 17:50:32",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144188136",
@@ -8814,7 +8858,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:51.996173",
+    "last_checked": "2027-01-02 02:19:34.167539",
     "update_count": 28,
     "last_update": "2024-04-11 23:47:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6474562312183814122",
@@ -8872,7 +8916,7 @@
       "Monsters are Coming! Rock and Road",
       "Monsters are Coming! Rock & Road"
     ],
-    "last_checked": "2027-01-01 20:34:53.474526",
+    "last_checked": "2027-01-02 02:19:35.471290",
     "update_count": 59,
     "last_update": "2026-12-10 14:03:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114421",
@@ -8936,7 +8980,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:54.960016",
+    "last_checked": "2027-01-02 02:19:36.960926",
     "update_count": 50,
     "last_update": "2024-08-22 19:43:51",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5875595438690244276",
@@ -9000,7 +9044,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:56.558307",
+    "last_checked": "2027-01-02 02:19:38.517452",
     "update_count": 50,
     "last_update": "2025-03-02 22:03:13",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1792751526128678",
@@ -9066,7 +9110,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:58.022427",
+    "last_checked": "2027-01-02 02:19:39.966443",
     "update_count": 50,
     "last_update": "2024-08-22 19:43:47",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5875595438690244118",
@@ -9092,7 +9136,7 @@
     "name": "Necesse",
     "app_type": "game",
     "short_description": "Build, quest, and conquer across an infinite procedurally generated world. Play alone or with friends as you establish a settlement and explore deep dungeons, fight monsters and bosses, mine rare ores, craft magical equipment, recruit specialists for your colony, and more!",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/f174a1bf95172169ec5822676e56428fe3201b23/header_alt_assets_8.jpg?t=1797603042",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/header.jpg?t=1797603042",
     "dimension_1": "c",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -9131,7 +9175,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:34:59.593650",
+    "last_checked": "2027-01-02 02:19:41.460139",
     "update_count": 60,
     "last_update": "2026-12-03 11:36:17",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572413",
@@ -9184,7 +9228,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:01.046786",
+    "last_checked": "2027-01-02 02:19:42.964469",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -9248,7 +9292,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:02.675099",
+    "last_checked": "2027-01-02 02:19:44.451587",
     "update_count": 8,
     "last_update": "2024-10-18 07:14:46",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6212244583179679946",
@@ -9296,14 +9340,14 @@
     "price_notes": null,
     "steam_tags": [
       "Turn-Based Tactics",
-      "Rogue-lite",
+      "Roguelite",
       "Deckbuilding",
       "Card Game",
       "Pixel Graphics",
       "Roguelike Deckbuilder",
       "Tactical",
       "Procedural Generation",
-      "Rogue-like",
+      "Roguelike",
       "Adventure"
     ],
     "genres": [
@@ -9312,7 +9356,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:03.994262",
+    "last_checked": "2027-01-02 02:19:45.966372",
     "update_count": 23,
     "last_update": "2024-10-30 09:44:11",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6146943657173872422",
@@ -9364,7 +9408,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:05.668231",
+    "last_checked": "2027-01-02 02:19:47.495568",
     "update_count": 1,
     "last_update": "2025-07-14 02:29:17",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1805065414315548",
@@ -9418,7 +9462,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:16.025525",
+    "last_checked": "2027-01-02 02:19:48.959231",
     "update_count": 1,
     "last_update": "2027-01-01 12:26:02",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463784839",
@@ -9481,7 +9525,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:07.121284",
+    "last_checked": "2027-01-02 02:19:50.467007",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -9542,7 +9586,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:08.515929",
+    "last_checked": "2027-01-02 02:19:51.982955",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -9594,7 +9638,7 @@
       "Racing"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:10.016355",
+    "last_checked": "2027-01-02 02:19:53.487728",
     "update_count": 4,
     "last_update": "2026-06-25 23:11:52",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165551857",
@@ -9638,7 +9682,7 @@
     "developer": "QuietPenguinGaming",
     "publisher": "QuietPenguinGaming",
     "release_date": "Aug 14, 2025",
-    "price_usd": 7.99,
+    "price_usd": 3.99,
     "price_notes": null,
     "steam_tags": [],
     "genres": [
@@ -9646,7 +9690,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:11.569364",
+    "last_checked": "2027-01-02 02:19:54.973489",
     "update_count": 33,
     "last_update": "2026-10-16 02:17:51",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706679655",
@@ -9697,7 +9741,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:13.044661",
+    "last_checked": "2027-01-02 02:19:56.467265",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -9750,7 +9794,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:14.649452",
+    "last_checked": "2027-01-02 02:19:57.971820",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -9803,7 +9847,7 @@
       "Hack and Slash",
       "Bullet Hell",
       "Top-Down Shooter",
-      "Rogue-lite",
+      "Roguelite",
       "PvE",
       "Shooter",
       "Action RPG"
@@ -9816,7 +9860,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:16.247379",
+    "last_checked": "2027-01-02 02:19:59.475298",
     "update_count": 4,
     "last_update": "2024-11-25 18:06:25",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783872412116221",
@@ -9870,7 +9914,7 @@
       "Demons",
       "Magic",
       "Action Roguelike",
-      "Rogue-like",
+      "Roguelike",
       "Hack and Slash",
       "Top-Down Shooter"
     ],
@@ -9879,7 +9923,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:17.480910",
+    "last_checked": "2027-01-02 02:20:00.955798",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -9932,7 +9976,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:19.089691",
+    "last_checked": "2027-01-02 02:20:02.529651",
     "update_count": 4,
     "last_update": "2026-11-30 12:39:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998603",
@@ -9997,7 +10041,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:20.595039",
+    "last_checked": "2027-01-02 02:20:03.956669",
     "update_count": 5,
     "last_update": null,
     "last_update_url": null,
@@ -10023,7 +10067,7 @@
     "name": "Necromancer\u2019s Domain",
     "app_type": "game",
     "short_description": "A dark fantasy dungeon management game where you rule as a necromancer. Build and defend your dungeon, resurrect fallen enemies as undead soldiers and workers, research forbidden magic, and expand your domain across the world.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304280/9094d0eea1089d053a2f1f24f5200a0310acce2f/header.jpg?t=1797840119",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304280/9094d0eea1089d053a2f1f24f5200a0310acce2f/header.jpg?t=1798771149",
     "dimension_1": "a",
     "dimension_2": "character",
     "dimension_3": "explicit",
@@ -10041,7 +10085,7 @@
     "developer": "akanecromancer",
     "publisher": "akanecromancer",
     "release_date": "Dec 21, 2026",
-    "price_usd": 11.04,
+    "price_usd": 12.99,
     "price_notes": null,
     "steam_tags": [],
     "genres": [
@@ -10051,7 +10095,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:22.059085",
+    "last_checked": "2027-01-02 02:20:05.463211",
     "update_count": 30,
     "last_update": "2027-01-01 18:58:11",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463785800",
@@ -10106,7 +10150,7 @@
       "Dark Fantasy",
       "Horror",
       "Singleplayer",
-      "Rogue-like",
+      "Roguelike",
       "Online Co-Op"
     ],
     "genres": [
@@ -10117,7 +10161,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:23.486466",
+    "last_checked": "2027-01-02 02:20:06.967029",
     "update_count": 15,
     "last_update": "2024-07-05 10:49:32",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5842939267339412357",
@@ -10168,7 +10212,7 @@
       "Tower Defense",
       "Cute",
       "Card Battler",
-      "Rogue-lite",
+      "Roguelite",
       "RTS",
       "Dungeon Crawler",
       "Casual",
@@ -10182,7 +10226,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:24.999537",
+    "last_checked": "2027-01-02 02:20:08.456966",
     "update_count": 51,
     "last_update": "2021-03-05 02:41:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4057152305715870665",
@@ -10232,11 +10276,11 @@
       "Zombies",
       "Action Roguelike",
       "Tower Defense",
-      "Rogue-lite",
+      "Roguelite",
       "Bullet Hell",
       "Strategy",
       "Top-Down",
-      "Rogue-like",
+      "Roguelike",
       "2D",
       "Pixel Graphics"
     ],
@@ -10247,7 +10291,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:26.494855",
+    "last_checked": "2027-01-02 02:20:10.046744",
     "update_count": 47,
     "last_update": "2026-04-28 15:10:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770245331",
@@ -10296,7 +10340,7 @@
     "steam_tags": [
       "Tower Defense",
       "Strategy",
-      "Rogue-lite",
+      "Roguelite",
       "Bullet Hell",
       "Real-Time",
       "Management",
@@ -10312,7 +10356,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:28.028073",
+    "last_checked": "2027-01-02 02:20:11.616270",
     "update_count": 27,
     "last_update": "2026-04-28 15:10:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770245330",
@@ -10373,7 +10417,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:29.507178",
+    "last_checked": "2027-01-02 02:20:12.960075",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -10424,9 +10468,9 @@
       "Combat",
       "Singleplayer",
       "Action Roguelike",
-      "Rogue-lite",
+      "Roguelite",
       "Third Person",
-      "Rogue-like",
+      "Roguelike",
       "Action-Adventure",
       "PvE",
       "3D"
@@ -10439,7 +10483,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:31.228879",
+    "last_checked": "2027-01-02 02:20:14.459058",
     "update_count": 33,
     "last_update": "2025-04-28 09:48:36",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797820624594929",
@@ -10505,7 +10549,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:32.487921",
+    "last_checked": "2027-01-02 02:20:15.962987",
     "update_count": 72,
     "last_update": "2026-11-17 17:30:50",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702694421",
@@ -10567,7 +10611,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:34.021308",
+    "last_checked": "2027-01-02 02:20:17.463592",
     "update_count": 38,
     "last_update": "2025-10-08 08:03:02",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1813041031177586",
@@ -10621,7 +10665,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:35.500009",
+    "last_checked": "2027-01-02 02:20:18.953913",
     "update_count": 17,
     "last_update": "2025-12-16 11:03:52",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818752592136914",
@@ -10686,7 +10730,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:37.087950",
+    "last_checked": "2027-01-02 02:20:20.459333",
     "update_count": 34,
     "last_update": "2023-01-18 10:29:41",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5035621474408136594",
@@ -10734,7 +10778,7 @@
     "price_notes": null,
     "steam_tags": [
       "Physics",
-      "Rogue-like",
+      "Roguelike",
       "Pixel Graphics",
       "Difficult",
       "Dungeon Crawler",
@@ -10752,7 +10796,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:38.552496",
+    "last_checked": "2027-01-02 02:20:21.965997",
     "update_count": 37,
     "last_update": "2025-01-25 06:44:58",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1789580505373683",
@@ -10800,22 +10844,22 @@
     "price_notes": null,
     "steam_tags": [
       "Action Roguelike",
+      "Roguelite",
       "Bullet Hell",
-      "Rogue-lite",
       "Auto Battler",
       "PvE",
-      "Rogue-like",
+      "Bullet Heaven",
+      "Roguelike",
       "2D",
       "Character Customization",
-      "Top-Down",
-      "Pixel Graphics"
+      "Top-Down"
     ],
     "genres": [
       "Action",
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:39.971985",
+    "last_checked": "2027-01-02 02:20:23.474459",
     "update_count": 42,
     "last_update": "2023-11-14 11:34:50",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5302486388017275582",
@@ -10869,7 +10913,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:41.574191",
+    "last_checked": "2027-01-02 02:20:25.015769",
     "update_count": 24,
     "last_update": "2025-12-01 02:39:49",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1817483467044853",
@@ -10921,7 +10965,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:42.990510",
+    "last_checked": "2027-01-02 02:20:26.483535",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -10969,7 +11013,7 @@
     "price_notes": null,
     "steam_tags": [
       "Colony Sim",
-      "Base-Building",
+      "Base Building",
       "Simulation",
       "Management",
       "Resource Management",
@@ -10985,7 +11029,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:44.484032",
+    "last_checked": "2027-01-02 02:20:27.972969",
     "update_count": 80,
     "last_update": "2026-12-18 20:49:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738891",
@@ -11048,7 +11092,7 @@
       "Adventure"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:46.042124",
+    "last_checked": "2027-01-02 02:20:29.598752",
     "update_count": 8,
     "last_update": "2015-10-19 16:03:00",
     "last_update_url": "http://store.steampowered.com/news/18907/",
@@ -11101,7 +11145,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:47.464775",
+    "last_checked": "2027-01-02 02:20:30.960656",
     "update_count": 2,
     "last_update": null,
     "last_update_url": null,
@@ -11168,7 +11212,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:49.026688",
+    "last_checked": "2027-01-02 02:20:32.300745",
     "update_count": 131,
     "last_update": "2026-08-17 00:07:26",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183784694",
@@ -11224,7 +11268,7 @@
       "Souls-like",
       "Dark Fantasy",
       "Multiplayer",
-      "Action"
+      "Dungeon Crawler"
     ],
     "genres": [
       "Action",
@@ -11234,7 +11278,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:50.511478",
+    "last_checked": "2027-01-02 02:20:33.816542",
     "update_count": 194,
     "last_update": "2026-09-03 00:54:35",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814441691",
@@ -11297,7 +11341,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:52.019748",
+    "last_checked": "2027-01-02 02:20:35.463196",
     "update_count": 51,
     "last_update": "2021-05-27 07:53:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4069544815356533175",
@@ -11366,7 +11410,7 @@
       "Pathfinder Wrath of the Righteous Enhanced Edition",
       "Pathfinder: Wrath of the Righteous Enhanced Edition"
     ],
-    "last_checked": "2027-01-01 20:35:53.520308",
+    "last_checked": "2027-01-02 02:20:36.967146",
     "update_count": 54,
     "last_update": "2025-05-15 04:59:29",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1799817379466905",
@@ -11420,7 +11464,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:55.053115",
+    "last_checked": "2027-01-02 02:20:38.483301",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -11486,7 +11530,7 @@
     "aliases": [
       "PoxNora"
     ],
-    "last_checked": "2027-01-01 20:35:56.512843",
+    "last_checked": "2027-01-02 02:20:40.004195",
     "update_count": 65,
     "last_update": "2026-10-01 06:59:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656379778",
@@ -11537,7 +11581,7 @@
       "Strategy",
       "Indie",
       "Turn-Based Combat",
-      "Rogue-like",
+      "Roguelike",
       "Dark Fantasy",
       "Pixel Graphics",
       "Auto Battler",
@@ -11550,7 +11594,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:58.073133",
+    "last_checked": "2027-01-02 02:20:41.468865",
     "update_count": 40,
     "last_update": "2026-08-31 01:34:45",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951308676",
@@ -11603,7 +11647,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:35:59.506024",
+    "last_checked": "2027-01-02 02:20:42.969707",
     "update_count": 9,
     "last_update": "2026-12-09 15:52:20",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110686",
@@ -11668,7 +11712,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:02.528129",
+    "last_checked": "2027-01-02 02:20:46.093101",
     "update_count": 33,
     "last_update": "2021-09-02 09:16:33",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4020014099088698603",
@@ -11719,7 +11763,7 @@
       "Dungeon Crawler",
       "Perma Death",
       "Turn-Based",
-      "Rogue-like",
+      "Roguelike",
       "Character Customization",
       "RPG",
       "2D",
@@ -11731,7 +11775,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:04.066118",
+    "last_checked": "2027-01-02 02:20:47.473229",
     "update_count": 54,
     "last_update": "2022-08-30 08:08:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4514316500021184627",
@@ -11781,10 +11825,10 @@
       "RPG",
       "Dark Fantasy",
       "Turn-Based Combat",
-      "Rogue-like",
+      "Roguelike",
       "2D",
       "Gothic",
-      "Rogue-lite",
+      "Roguelite",
       "Strategy RPG",
       "Hand-drawn",
       "Action Roguelike"
@@ -11794,7 +11838,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:05.500092",
+    "last_checked": "2027-01-02 02:20:48.971050",
     "update_count": 27,
     "last_update": "2022-07-11 05:30:13",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4539082035573577046",
@@ -11820,7 +11864,7 @@
     "name": "Rotwood",
     "app_type": "game",
     "short_description": "The world has been thrown into chaos, and it's up to you and your friends to battle the corrupted beasts of the Rotwood. Upgrade your gear, choose your preferred weapon, and hone your skills to defend your safe haven.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015270/bc61ba6b2b9c8614f4a1b4e638dde5fcd50be5e0/header_alt_assets_3.jpg?t=1793315419",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015270/c0e04e87c4d7f64e7ec49e13b0e294547c6784ea/header.jpg?t=1793315419",
     "dimension_1": "c",
     "dimension_2": "character",
     "dimension_3": "implied",
@@ -11841,16 +11885,16 @@
     "price_usd": 19.79,
     "price_notes": null,
     "steam_tags": [
-      "Early Access",
-      "Hack and Slash",
       "Dungeon Crawler",
-      "Rogue-lite",
+      "Hack and Slash",
+      "Roguelite",
       "Beat 'em up",
       "PvE",
-      "Rogue-like",
-      "RPG",
+      "Roguelike",
+      "Family Friendly",
       "2D",
-      "Action"
+      "RPG",
+      "Co-op"
     ],
     "genres": [
       "Action",
@@ -11858,7 +11902,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:07.076377",
+    "last_checked": "2027-01-02 02:20:50.465924",
     "update_count": 59,
     "last_update": "2026-11-18 21:57:10",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425989",
@@ -11907,7 +11951,7 @@
     "steam_tags": [
       "God Game",
       "Villain Protagonist",
-      "Base-Building",
+      "Base Building",
       "Colony Sim",
       "Simulation",
       "City Builder",
@@ -11922,7 +11966,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:08.638886",
+    "last_checked": "2027-01-02 02:20:52.045587",
     "update_count": 53,
     "last_update": "2026-02-15 14:04:10",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1824644522844141",
@@ -11986,7 +12030,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:10.079217",
+    "last_checked": "2027-01-02 02:20:53.461959",
     "update_count": 75,
     "last_update": "2026-10-26 17:11:26",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114045494",
@@ -12033,14 +12077,14 @@
     "price_usd": 6.24,
     "price_notes": null,
     "steam_tags": [
-      "Rogue-lite",
+      "Roguelite",
       "Co-op",
       "Action Roguelike",
       "Indie",
       "Hack and Slash",
       "Action",
       "Online Co-Op",
-      "Rogue-like",
+      "Roguelike",
       "RPG",
       "Mythology"
     ],
@@ -12050,7 +12094,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:11.527058",
+    "last_checked": "2027-01-02 02:20:54.960735",
     "update_count": 45,
     "last_update": "2026-05-20 16:18:55",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318566407",
@@ -12110,7 +12154,7 @@
     ],
     "genres": [],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:13.050760",
+    "last_checked": "2027-01-02 02:20:56.600544",
     "update_count": 1,
     "last_update": null,
     "last_update_url": null,
@@ -12175,7 +12219,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:15.994034",
+    "last_checked": "2027-01-02 02:20:59.474349",
     "update_count": 4,
     "last_update": null,
     "last_update_url": null,
@@ -12238,7 +12282,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:17.563363",
+    "last_checked": "2027-01-02 02:21:00.962024",
     "update_count": 48,
     "last_update": "2024-09-02 11:00:02",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6240387642469644892",
@@ -12293,7 +12337,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:17.575830",
+    "last_checked": "2027-01-02 02:21:02.468400",
     "update_count": 16,
     "last_update": "2024-09-28 06:14:05",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6339469370187929628",
@@ -12356,7 +12400,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:18.985815",
+    "last_checked": "2027-01-02 02:21:03.953617",
     "update_count": 10,
     "last_update": "2024-05-24 10:52:24",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5741605105611610422",
@@ -12407,9 +12451,9 @@
       "Action",
       "Action Roguelike",
       "Pixel Graphics",
-      "Rogue-like",
+      "Roguelike",
       "2D",
-      "Rogue-lite",
+      "Roguelite",
       "Singleplayer",
       "Platformer",
       "Metroidvania"
@@ -12421,7 +12465,7 @@
     "aliases": [
       "Skul The Hero Slayer"
     ],
-    "last_checked": "2027-01-01 20:36:20.543307",
+    "last_checked": "2027-01-02 02:21:05.469264",
     "update_count": 48,
     "last_update": "2024-06-26 18:58:29",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5842939267307838601",
@@ -12474,7 +12518,7 @@
       "Casual"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:21.973364",
+    "last_checked": "2027-01-02 02:21:07.050344",
     "update_count": 62,
     "last_update": "2026-10-19 21:02:22",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706692297",
@@ -12522,7 +12566,7 @@
     "price_notes": null,
     "steam_tags": [
       "Dark Fantasy",
-      "Rogue-lite",
+      "Roguelite",
       "Zombies",
       "Co-op",
       "Adventure",
@@ -12540,7 +12584,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:23.552593",
+    "last_checked": "2027-01-02 02:21:08.589649",
     "update_count": 11,
     "last_update": "2024-11-11 03:43:38",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6148070194801710067",
@@ -12595,7 +12639,7 @@
     "aliases": [
       "Slay the Spire II"
     ],
-    "last_checked": "2027-01-01 20:36:25.038057",
+    "last_checked": "2027-01-02 02:21:10.062727",
     "update_count": 40,
     "last_update": "2026-12-11 01:58:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116760",
@@ -12644,9 +12688,9 @@
     "steam_tags": [
       "Bullet Hell",
       "Action Roguelike",
-      "Rogue-lite",
+      "Roguelite",
       "Deckbuilding",
-      "Rogue-like",
+      "Roguelike",
       "2D",
       "Shoot 'Em Up",
       "Top-Down Shooter",
@@ -12659,7 +12703,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:26.556981",
+    "last_checked": "2027-01-02 02:21:11.573011",
     "update_count": 48,
     "last_update": "2024-12-06 17:20:56",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1785321795643224",
@@ -12712,7 +12756,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:27.999236",
+    "last_checked": "2027-01-02 02:21:13.061996",
     "update_count": 32,
     "last_update": "2026-08-21 14:10:39",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228668528",
@@ -12764,7 +12808,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:29.670579",
+    "last_checked": "2027-01-02 02:21:14.638737",
     "update_count": 56,
     "last_update": "2026-11-27 06:56:45",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852988262",
@@ -12828,7 +12872,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:30.994030",
+    "last_checked": "2027-01-02 02:21:16.071205",
     "update_count": 80,
     "last_update": "2026-12-11 16:41:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119927",
@@ -12879,7 +12923,7 @@
       "Traditional Roguelike",
       "Fantasy",
       "Villain Protagonist",
-      "Rogue-like",
+      "Roguelike",
       "Open World",
       "Turn-Based",
       "Perma Death",
@@ -12891,7 +12935,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:32.656933",
+    "last_checked": "2027-01-02 02:21:17.646455",
     "update_count": 27,
     "last_update": "2022-09-08 23:56:57",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4606641560251108094",
@@ -12940,10 +12984,10 @@
     "steam_tags": [
       "Bullet Heaven",
       "Action Roguelike",
-      "Rogue-lite",
+      "Roguelite",
       "Bullet Hell",
       "Action RPG",
-      "Rogue-like",
+      "Roguelike",
       "Crafting",
       "RPG",
       "Hack and Slash",
@@ -12955,7 +12999,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:34.098276",
+    "last_checked": "2027-01-02 02:21:19.092251",
     "update_count": 56,
     "last_update": "2025-10-04 02:26:46",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772537196",
@@ -13010,7 +13054,7 @@
       "Multiplayer",
       "Singleplayer",
       "Story Rich",
-      "Base-Building",
+      "Base Building",
       "Gore"
     ],
     "genres": [
@@ -13018,7 +13062,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:35.553552",
+    "last_checked": "2027-01-02 02:21:20.544583",
     "update_count": 15,
     "last_update": "2020-11-03 10:22:36",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3884878205233340138",
@@ -13081,7 +13125,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:37.005464",
+    "last_checked": "2027-01-02 02:21:22.073940",
     "update_count": 36,
     "last_update": "2025-06-18 02:20:26",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1802893906690978",
@@ -13148,7 +13192,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:38.470912",
+    "last_checked": "2027-01-02 02:21:23.568232",
     "update_count": 35,
     "last_update": "2024-06-14 08:48:42",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6890025005352957093",
@@ -13203,7 +13247,7 @@
       "Starcraft 2",
       "SC2"
     ],
-    "last_checked": "2027-01-01 20:31:09.700634",
+    "last_checked": "2027-01-02 02:15:42.726498",
     "update_count": 16,
     "last_update": "2026-10-07 20:05:34",
     "last_update_url": "https://news.blizzard.com/en-us/article/24309308/starcraft-ii-5-0-17-patch-notes",
@@ -13265,7 +13309,7 @@
       "Action"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:40.039787",
+    "last_checked": "2027-01-02 02:21:25.060229",
     "update_count": 8,
     "last_update": null,
     "last_update_url": null,
@@ -13329,7 +13373,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:41.526552",
+    "last_checked": "2027-01-02 02:21:26.570846",
     "update_count": 4,
     "last_update": "2022-07-10 05:03:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4539082035569866792",
@@ -13376,7 +13420,7 @@
     "price_usd": 7.49,
     "price_notes": null,
     "steam_tags": [
-      "Rogue-lite",
+      "Roguelite",
       "Action RPG",
       "Local Multiplayer",
       "Co-op",
@@ -13394,7 +13438,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:42.976797",
+    "last_checked": "2027-01-02 02:21:28.083559",
     "update_count": 19,
     "last_update": "2021-02-03 07:49:43",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4051520269922502809",
@@ -13459,7 +13503,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:44.488375",
+    "last_checked": "2027-01-02 02:21:29.573535",
     "update_count": 11,
     "last_update": "2025-03-14 10:54:16",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1794102528103029",
@@ -13505,13 +13549,24 @@
     "release_date": "Dec 16, 2026",
     "price_usd": 11.99,
     "price_notes": null,
-    "steam_tags": [],
+    "steam_tags": [
+      "Action",
+      "Cute",
+      "Cartoon",
+      "Comedy",
+      "Dark Comedy",
+      "PvE",
+      "Casual",
+      "Gore",
+      "Singleplayer",
+      "Zombies"
+    ],
     "genres": [
       "Action",
       "Casual"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:20.576627",
+    "last_checked": "2027-01-02 02:21:31.055714",
     "update_count": 5,
     "last_update": null,
     "last_update_url": null,
@@ -13576,7 +13631,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:45.970736",
+    "last_checked": "2027-01-02 02:21:32.549354",
     "update_count": 37,
     "last_update": "2026-03-20 15:07:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365759062",
@@ -13626,13 +13681,13 @@
       "Deckbuilding",
       "Card Game",
       "Dark Fantasy",
-      "Rogue-like",
+      "Roguelike",
       "Story Rich",
       "Turn-Based",
       "RPG",
       "Choices Matter",
       "Singleplayer",
-      "Base-Building"
+      "Base Building"
     ],
     "genres": [
       "Action",
@@ -13640,7 +13695,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:47.499789",
+    "last_checked": "2027-01-02 02:21:34.110648",
     "update_count": 49,
     "last_update": "2025-05-24 09:21:14",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1800357164476696",
@@ -13705,7 +13760,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:49.140995",
+    "last_checked": "2027-01-02 02:21:35.610069",
     "update_count": 66,
     "last_update": "2026-10-15 15:01:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706677627",
@@ -13753,7 +13808,7 @@
     "price_notes": null,
     "steam_tags": [
       "Traditional Roguelike",
-      "Rogue-like",
+      "Roguelike",
       "Turn-Based",
       "Dungeon Crawler",
       "Perma Death",
@@ -13769,7 +13824,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:50.498324",
+    "last_checked": "2027-01-02 02:21:37.124787",
     "update_count": 49,
     "last_update": "2020-11-06 16:56:21",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3887130640398210621",
@@ -13822,7 +13877,7 @@
       "Dungeon Crawler",
       "Difficult",
       "Turn-Based",
-      "Rogue-like",
+      "Roguelike",
       "RPG",
       "Female Protagonist",
       "Turn-Based Strategy"
@@ -13832,7 +13887,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:36:52.019677",
+    "last_checked": "2027-01-02 02:21:38.560953",
     "update_count": 51,
     "last_update": "2026-10-09 04:27:33",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067931975",
@@ -13885,7 +13940,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:18.995411",
+    "last_checked": "2027-01-02 02:21:40.057652",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -13951,7 +14006,7 @@
     "aliases": [
       "The Bard's Tale ARPG Remastered and Resnarkled"
     ],
-    "last_checked": "2027-01-01 20:36:53.549507",
+    "last_checked": "2027-01-02 02:21:41.552363",
     "update_count": 6,
     "last_update": "2017-10-26 07:39:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571572127378163",
@@ -14017,7 +14072,7 @@
       "The Bards Tale IV Directors Cut",
       "The Bards Tale 4 Directors Cut"
     ],
-    "last_checked": "2027-01-01 20:36:54.971112",
+    "last_checked": "2027-01-02 02:21:43.070402",
     "update_count": 6,
     "last_update": "2020-02-20 12:20:38",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2578811485592884501",
@@ -14082,7 +14137,7 @@
       "Morrowind",
       "The Elder Scrolls III: Morrowind"
     ],
-    "last_checked": "2027-01-01 20:37:01.048906",
+    "last_checked": "2027-01-02 02:21:49.047725",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -14147,7 +14202,7 @@
       "Oblivion",
       "The Elder Scrolls IV: Oblivion"
     ],
-    "last_checked": "2027-01-01 20:37:02.488510",
+    "last_checked": "2027-01-02 02:21:50.564288",
     "update_count": 3,
     "last_update": null,
     "last_update_url": null,
@@ -14213,7 +14268,7 @@
       "Skyrim Special Edition",
       "The Elder Scrolls V: Skyrim"
     ],
-    "last_checked": "2027-01-01 20:37:03.991628",
+    "last_checked": "2027-01-02 02:21:52.055527",
     "update_count": 6,
     "last_update": "2026-08-20 16:55:37",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228665884",
@@ -14282,7 +14337,7 @@
       "Elder Scrolls Online",
       "The Elder Scrolls Online"
     ],
-    "last_checked": "2027-01-01 20:37:05.521835",
+    "last_checked": "2027-01-02 02:21:53.579006",
     "update_count": 107,
     "last_update": "2026-10-22 17:03:03",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114033073",
@@ -14346,7 +14401,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:06.994521",
+    "last_checked": "2027-01-02 02:21:55.057584",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -14410,7 +14465,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:08.479596",
+    "last_checked": "2027-01-02 02:21:56.617379",
     "update_count": 57,
     "last_update": "2026-08-10 12:41:55",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314351217",
@@ -14463,7 +14518,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:10.019886",
+    "last_checked": "2027-01-02 02:21:58.138766",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -14526,7 +14581,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:11.510031",
+    "last_checked": "2027-01-02 02:21:59.590251",
     "update_count": 44,
     "last_update": "2026-08-12 14:27:59",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183773872",
@@ -14582,7 +14637,7 @@
       "Villain Protagonist",
       "Dungeon Crawler",
       "Action Roguelike",
-      "Rogue-lite"
+      "Roguelite"
     ],
     "genres": [
       "Action",
@@ -14591,7 +14646,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:13.040733",
+    "last_checked": "2027-01-02 02:22:00.973233",
     "update_count": 50,
     "last_update": "2023-10-26 10:00:09",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5229301621576669351",
@@ -14639,9 +14694,9 @@
     "price_notes": null,
     "steam_tags": [
       "Strategy",
-      "Rogue-like",
-      "Card Battler",
+      "Roguelike",
       "Auto Battler",
+      "Card Battler",
       "Fantasy",
       "Deckbuilding",
       "Card Game",
@@ -14653,7 +14708,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:14.589518",
+    "last_checked": "2027-01-02 02:22:02.533709",
     "update_count": 50,
     "last_update": "2025-05-02 09:48:07",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1798454487642163",
@@ -14718,7 +14773,7 @@
     "aliases": [
       "Titan Quest"
     ],
-    "last_checked": "2027-01-01 20:37:15.996939",
+    "last_checked": "2027-01-02 02:22:04.041090",
     "update_count": 43,
     "last_update": "2021-12-03 10:00:12",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224936215388060272",
@@ -14781,7 +14836,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:17.542162",
+    "last_checked": "2027-01-02 02:22:05.482673",
     "update_count": 27,
     "last_update": "2025-11-20 04:06:27",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1816849002010503",
@@ -14848,7 +14903,7 @@
       "Total War: Warhammer 2",
       "Total War Warhammer 2"
     ],
-    "last_checked": "2027-01-01 20:37:19.037692",
+    "last_checked": "2027-01-02 02:22:06.977968",
     "update_count": 31,
     "last_update": "2026-07-28 16:00:17",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839041357038390",
@@ -14911,7 +14966,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:20.319802",
+    "last_checked": "2027-01-02 02:22:08.474045",
     "update_count": 100,
     "last_update": "2026-12-08 12:03:35",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590825",
@@ -14977,7 +15032,7 @@
     "aliases": [
       "Tree of Savior"
     ],
-    "last_checked": "2027-01-01 20:37:21.994933",
+    "last_checked": "2027-01-02 02:22:09.969203",
     "update_count": 140,
     "last_update": "2026-12-29 07:10:31",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463773731",
@@ -15037,7 +15092,7 @@
     "aliases": [
       "UNDEAD FACTORY: Zombie Pandemic"
     ],
-    "last_checked": "2027-01-01 20:37:23.483980",
+    "last_checked": "2027-01-02 02:22:11.467299",
     "update_count": 2,
     "last_update": null,
     "last_update_url": null,
@@ -15102,7 +15157,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:24.972646",
+    "last_checked": "2027-01-02 02:22:12.978555",
     "update_count": 49,
     "last_update": "2023-10-18 08:11:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5218041989039608362",
@@ -15157,8 +15212,8 @@
       "Hack and Slash",
       "Singleplayer",
       "Action RPG",
-      "Strategy",
-      "Strategy RPG"
+      "Strategy RPG",
+      "Strategy"
     ],
     "genres": [
       "Action",
@@ -15167,7 +15222,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:26.506046",
+    "last_checked": "2027-01-02 02:22:14.475859",
     "update_count": 34,
     "last_update": "2023-10-18 08:11:19",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5218041989039608354",
@@ -15230,7 +15285,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:28.001008",
+    "last_checked": "2027-01-02 02:22:15.960242",
     "update_count": 4,
     "last_update": "2025-07-26 13:20:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1806064758672808",
@@ -15295,7 +15350,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:29.486972",
+    "last_checked": "2027-01-02 02:22:17.463902",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -15358,7 +15413,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:31.038741",
+    "last_checked": "2027-01-02 02:22:19.001144",
     "update_count": 20,
     "last_update": "2022-10-08 14:34:48",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4613399405948739381",
@@ -15407,14 +15462,14 @@
     "steam_tags": [
       "Survival",
       "Open World",
-      "Base-Building",
+      "Base Building",
       "Vampires",
       "Multiplayer",
       "Crafting",
       "Online Co-Op",
       "PvE",
-      "Sandbox",
-      "Building"
+      "Character Customization",
+      "Sandbox"
     ],
     "genres": [
       "Action",
@@ -15422,7 +15477,7 @@
       "Massively Multiplayer"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:32.475065",
+    "last_checked": "2027-01-02 02:22:20.498332",
     "update_count": 46,
     "last_update": "2026-12-21 10:46:42",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747062",
@@ -15477,7 +15532,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:34.023704",
+    "last_checked": "2027-01-02 02:22:21.984242",
     "update_count": 14,
     "last_update": "2025-12-14 05:45:00",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818752592131116",
@@ -15534,7 +15589,7 @@
       "Warcraft 3 Reforged",
       "Warcraft III Reforged"
     ],
-    "last_checked": "2027-01-01 20:31:07.341017",
+    "last_checked": "2027-01-02 02:15:41.096666",
     "update_count": 24,
     "last_update": "2024-11-13 18:00:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24167122/warcraft-iii-reforged-patch-notes-patch-2-0-0",
@@ -15586,7 +15641,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:06.698639",
+    "last_checked": "2027-01-02 02:15:39.915243",
     "update_count": 22,
     "last_update": "2025-06-12 23:28:45",
     "last_update_url": "https://news.blizzard.com/en-us/article/24213949/patch-notes-honorable-horde-balance-changes-and-bugfixes",
@@ -15650,7 +15705,7 @@
       "Free To Play"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:43.004215",
+    "last_checked": "2027-01-02 02:22:30.986443",
     "update_count": 175,
     "last_update": "2025-10-30 09:34:16",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815034432875936",
@@ -15714,7 +15769,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:44.322638",
+    "last_checked": "2027-01-02 02:22:32.509920",
     "update_count": 46,
     "last_update": "2026-12-15 14:33:53",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133486",
@@ -15778,7 +15833,7 @@
     "aliases": [
       "Warlock Master of the Arcane"
     ],
-    "last_checked": "2027-01-01 20:37:45.992565",
+    "last_checked": "2027-01-02 02:22:34.043908",
     "update_count": 19,
     "last_update": "2014-04-10 10:16:18",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/920166227241397473",
@@ -15842,7 +15897,7 @@
     "aliases": [
       "Warlock 2"
     ],
-    "last_checked": "2027-01-01 20:37:47.479829",
+    "last_checked": "2027-01-02 02:22:35.490589",
     "update_count": 14,
     "last_update": "2014-04-10 10:27:04",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/920166227241869384",
@@ -15897,7 +15952,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:48.997771",
+    "last_checked": "2027-01-02 02:22:36.959481",
     "update_count": 2,
     "last_update": "2026-07-08 13:14:10",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165580360",
@@ -15946,13 +16001,13 @@
     "steam_tags": [
       "Action Roguelike",
       "Pixel Graphics",
-      "Rogue-like",
+      "Roguelike",
       "Dungeon Crawler",
       "Local Co-Op",
       "Magic",
       "Action",
       "Multiplayer",
-      "Rogue-lite",
+      "Roguelite",
       "Adventure"
     ],
     "genres": [
@@ -15961,7 +16016,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:50.496446",
+    "last_checked": "2027-01-02 02:22:38.469222",
     "update_count": 40,
     "last_update": "2021-09-17 10:05:15",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5418383147739709667",
@@ -16013,7 +16068,7 @@
       "Online Co-Op",
       "Dungeon Crawler",
       "Hack and Slash",
-      "Rogue-like",
+      "Roguelike",
       "Multiplayer",
       "Fast-Paced",
       "Magic",
@@ -16025,7 +16080,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:52.018254",
+    "last_checked": "2027-01-02 02:22:39.966623",
     "update_count": 45,
     "last_update": "2025-07-24 10:37:42",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1806064758616832",
@@ -16090,7 +16145,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:53.490936",
+    "last_checked": "2027-01-02 02:22:41.461706",
     "update_count": 58,
     "last_update": "2023-07-20 06:19:45",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5124584051969813693",
@@ -16141,7 +16196,7 @@
       "MMORPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:31:05.573154",
+    "last_checked": "2027-01-02 02:15:38.947524",
     "update_count": 34,
     "last_update": "2025-12-23 18:00:00",
     "last_update_url": "https://news.blizzard.com/en-us/article/24244426/what-to-do-before-the-midnight-pre-expansion-content-update",
@@ -16189,14 +16244,14 @@
     "price_notes": null,
     "steam_tags": [
       "FPS",
-      "Rogue-lite",
+      "Roguelite",
       "Shooter",
       "Boomer Shooter",
       "Arena Shooter",
       "Dungeon Crawler",
       "Action Roguelike",
       "Colorful",
-      "Rogue-like",
+      "Roguelike",
       "Action"
     ],
     "genres": [
@@ -16204,7 +16259,7 @@
       "Indie"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:56.481605",
+    "last_checked": "2027-01-02 02:22:44.503131",
     "update_count": 50,
     "last_update": "2026-01-28 06:36:43",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198599973",
@@ -16271,7 +16326,7 @@
     "aliases": [
       "Zombidle"
     ],
-    "last_checked": "2027-01-01 20:37:58.010164",
+    "last_checked": "2027-01-02 02:22:46.036163",
     "update_count": 22,
     "last_update": "2017-12-01 15:32:53",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4249665521687404287",
@@ -16333,7 +16388,7 @@
       "Simulation"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:21.999941",
+    "last_checked": "2027-01-02 02:22:47.493105",
     "update_count": 6,
     "last_update": "2026-12-18 03:28:37",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734821",
@@ -16386,7 +16441,7 @@
       "Early Access"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:37:59.488963",
+    "last_checked": "2027-01-02 02:22:48.992053",
     "update_count": 9,
     "last_update": "2026-01-23 03:33:12",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1822556746160642",
@@ -16439,7 +16494,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:23.522066",
+    "last_checked": "2027-01-02 02:22:50.477124",
     "update_count": 0,
     "last_update": null,
     "last_update_url": null,
@@ -16503,7 +16558,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:01.004180",
+    "last_checked": "2027-01-02 02:22:51.987515",
     "update_count": 49,
     "last_update": "2020-02-27 12:32:54",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2578812118952469166",
@@ -16557,7 +16612,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:02.601953",
+    "last_checked": "2027-01-02 02:22:53.474656",
     "update_count": 50,
     "last_update": "2026-05-29 11:11:28",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530890483",
@@ -16618,7 +16673,7 @@
       "Strategy"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:04.036765",
+    "last_checked": "2027-01-02 02:22:54.980613",
     "update_count": 2,
     "last_update": "2013-12-09 19:12:00",
     "last_update_url": "http://store.steampowered.com/news/12032/",
@@ -16644,7 +16699,7 @@
     "name": "Zorbus",
     "app_type": "game",
     "short_description": "Zorbus is a fantasy-themed, tile-based, turn-based, traditional roguelike game.",
-    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125420/header.jpg?t=1797800498",
+    "header_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125420/header.jpg?t=1798581205",
     "dimension_1": "c",
     "dimension_2": "character",
     "dimension_3": "explicit",
@@ -16666,7 +16721,7 @@
     "price_notes": null,
     "steam_tags": [
       "Traditional Roguelike",
-      "Rogue-like",
+      "Roguelike",
       "Dungeon Crawler",
       "RPG",
       "Fantasy",
@@ -16681,7 +16736,7 @@
       "RPG"
     ],
     "aliases": [],
-    "last_checked": "2027-01-01 20:38:05.485606",
+    "last_checked": "2027-01-02 02:22:56.494022",
     "update_count": 52,
     "last_update": "2026-12-29 22:42:44",
     "last_update_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776024",
